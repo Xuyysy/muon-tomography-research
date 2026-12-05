@@ -15,6 +15,8 @@ Consult [research_context/SKILL_ROUTING.md](research_context/SKILL_ROUTING.md) f
 
 ## Research standard
 
+- Prefer a practical, publishable contribution at proportionate cost; small genuine innovations are welcome. Do not rule out high-impact journals or stronger topics in advance. Assess both scientific upside and feasibility, deepen the work if evidence supports greater impact, and match the venue to the actual contribution. Avoid needless infrastructure and paperwork. Follow the [lightweight workflow](research_context/WORKFLOW.md) and its four small indexes; use the basic consistency checker before checkpointing.
+
 - Select a specific physically meaningful question before selecting an algorithm. Compare closest prior art and strong classical baselines; define observable inputs, independent validation units, realistic data access, failure criteria and uncertainty.
 - Preserve negative results. Do not force neural networks, prior hypotheses, or inherited algorithms into a new topic. No priority/novelty claim based on a limited search.
 - Use direct repository edits for scoped public documentation, code and tests; for complex implementation prepare exact copy-ready Codex instructions if materially helpful.
