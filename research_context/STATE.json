@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "revision": 1,
+  "as_of": "2026-12-05",
+  "repository": "Xuyysy/muon-tomography-research",
+  "phase": "open_research_question_exploration",
+  "formal_topic": null,
+  "accepted_new_scientific_claims": [],
+  "historical_reference": {
+    "repository": "Xuyysy/muon-imaging-reconstruction",
+    "context_commit": "0fc5b628995bd8599bb486718e2d7513329521ee",
+    "context_path": "research_context/STATE.json",
+    "scientific_commit": "7626414945133244d39842abd45cfc7033f700be",
+    "status": "historical_reference_only",
+    "limits": "Historical E1-E9 and negative results preserved; no code or datasets migrated, no automatic scientific acceptance."
+  },
+  "workflow": {
+    "startup": "AGENTS.md",
+    "selection": "research_questions/SELECTION_PROTOCOL.md",
+    "skills": "research_context/SKILL_ROUTING.md",
+    "skill_status": "pinned_references_screened_not_native_installed",
+    "literature": "literature/README.md",
+    "data": "data/README.md",
+    "paper": "paper/README.md"
+  },
+  "engineering": {
+    "compute": "Existing external compute capability may be reused only under reviewed task approval and data boundaries; see authorized private handoff for current compute state.",
+    "limits": "No new event or training budget. Historical Geant4 identity/energy/provenance issues remain unresolved; no production change."
+  },
+  "active_task": {
+    "id": "S0",
+    "status": "open_topic_screening_pending",
+    "scope": "Updated broad literature and data-access inventory, competing research questions and explicit falsification gates; no formal direction freeze, simulation, training or production modifications.",
+    "read": [
+      "AGENTS.md",
+      "research_questions/SELECTION_PROTOCOL.md",
+      "research_context/SKILL_ROUTING.md",
+      "literature/README.md",
+      "data/README.md"
+    ]
+  },
+  "blockers": [
+    "No final selected scientific question or new demonstrated novelty.",
+    "Real experimental data access/schema and detector specifications not verified.",
+    "Any reused simulation pipeline must be reviewed before production evidence."
+  ],
+  "next_action": "Conduct evidence-based topic exploration and public-data feasibility screening, using task-appropriate reviewed skill guidance; retain only defensible candidates. Keep unapproved unpublished details private. No new simulation or training."
+}
