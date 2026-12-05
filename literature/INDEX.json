@@ -1,5 +1,174 @@
 {
   "schema_version": 1,
-  "records": [],
-  "searches": []
+  "records": [
+    {
+      "id": "L001",
+      "title": "Statistical reconstruction for cosmic ray muon tomography",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17688203/",
+      "evidence_level": "abstract",
+      "year": 2007,
+      "doi": "10.1109/TIP.2007.901239",
+      "note": "Classical statistical MLEM reconstruction; reported method, not reproduced."
+    },
+    {
+      "id": "L002",
+      "title": "TomOpt: differential optimisation for task- and constraint-aware design of particle detectors in the context of muon tomography",
+      "url": "https://research-information.bris.ac.uk/en/publications/tomopt-differential-optimisation-for-task-and-constraint-aware-de/",
+      "evidence_level": "abstract",
+      "year": 2024,
+      "doi": "10.1088/2632-2153/ad52e7",
+      "note": "Task-specific differentiable detector design."
+    },
+    {
+      "id": "L003",
+      "title": "Experimental study of multiple-orientation muon tomography with image optimization in sparse data environments",
+      "url": "https://journals.aps.org/prapplied/abstract/10.1103/tl8q-lw81",
+      "evidence_level": "abstract",
+      "year": 2025,
+      "doi": "10.1103/tl8q-lw81",
+      "note": "Experimental multiple orientations, inverse Radon and combined depth-of-field reconstructions."
+    },
+    {
+      "id": "L004",
+      "title": "MuTEA: Muon Trajectory Estimate Algorithm for Muon Tomography",
+      "url": "https://chinarxiv.org/items/chinaxiv-202509.00054",
+      "evidence_level": "abstract",
+      "year": 2025,
+      "note": "Preprint; abstract and selected text reviewed, Bayesian trajectory estimation and experimental imaging; not reproduced."
+    },
+    {
+      "id": "L005",
+      "title": "Nuisance-Aware Muon Tomography",
+      "url": "https://arxiv.org/abs/2606.20180",
+      "evidence_level": "abstract",
+      "year": 2026,
+      "doi": "10.48550/arXiv.2606.20180",
+      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only."
+    },
+    {
+      "id": "L006",
+      "title": "A differentiable neural-field forward model for cosmic-ray muon scattering tomography",
+      "url": "https://doi.org/10.1016/j.nima.2026.171923",
+      "evidence_level": "metadata",
+      "year": 2026,
+      "doi": "10.1016/j.nima.2026.171923",
+      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established."
+    },
+    {
+      "id": "L007",
+      "title": "U-Net based image enhancement for short-time Muon Scattering Tomography",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168900226005231",
+      "evidence_level": "metadata",
+      "year": 2026,
+      "doi": "10.1016/j.nima.2026.171797",
+      "note": "Publisher search excerpts: hybrid simulated and experimental noise training; not full text."
+    },
+    {
+      "id": "L008",
+      "title": "Real-time dual-telescope normalization for improved density estimation in absorption muography",
+      "url": "https://www.nature.com/articles/s42005-026-02921-z",
+      "evidence_level": "metadata",
+      "year": 2026,
+      "doi": "10.1038/s42005-026-02921-z",
+      "note": "Publisher search excerpts describe real-time normalization; raw data on reasonable request; full page fetch failed."
+    },
+    {
+      "id": "L009",
+      "title": "Laboratory-scale muography experiments to estimate density and saturation in porous media",
+      "url": "https://www.nature.com/articles/s43247-025-03010-9",
+      "evidence_level": "metadata",
+      "year": 2025,
+      "doi": "10.1038/s43247-025-03010-9",
+      "note": "Publisher search excerpts; laboratory transmission measurements and density/saturation estimation."
+    },
+    {
+      "id": "L010",
+      "title": "Algebraic image reconstruction for muon scattering computed tomography without tracing",
+      "url": "https://doi.org/10.1063/5.0273571",
+      "evidence_level": "metadata",
+      "year": 2025,
+      "doi": "10.1063/5.0273571",
+      "note": "Search excerpts describe algebraic reconstruction; associated dataset restricted."
+    },
+    {
+      "id": "L011",
+      "title": "Recent research progress on cosmic ray muon imaging technology",
+      "url": "https://doi.org/10.1016/j.net.2025.104091",
+      "evidence_level": "metadata",
+      "year": 2025,
+      "doi": "10.1016/j.net.2025.104091",
+      "note": "Review lead; search excerpts only."
+    },
+    {
+      "id": "L012",
+      "title": "Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents",
+      "url": "https://arxiv.org/abs/2609.00065",
+      "evidence_level": "abstract",
+      "year": 2026,
+      "doi": "10.48550/arXiv.2609.00065",
+      "note": "Procedural guidance citation, v2 dated 2026-09-02; not domain evidence. Used pinned literature-review and scientific-critical-thinking at 4c84072e38c381581b8217a314211d24cc20a4d3; research-explorer at 744ab2049a7b52ae726c43313468fd518b330980. Lightweight scoping, not systematic review; no scripts or external APIs executed."
+    }
+  ],
+  "searches": [
+    {
+      "date": "2026-12-05",
+      "query": "muon scattering tomography depth resolution displacement angle covariance identifiability limited angle momentum 2025 2026",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon tomography open experimental dataset scattering ROOT detector calibration public data MuTEA",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muography 2025 2026 open data transmission atmospheric correction detector systematic uncertainty",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "TomOpt muon tomography detector optimisation 2632-2153 ad52e7 task inference",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon tomography depth resolution multiple orientation experimental study 064068 2025 arxiv",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon scattering tomography public data dataset zenodo raw tracks experimental muon open data scattering",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon tomography scattering Fisher information depth resolution identifiability limited angle detection angle displacement Schultz maximum likelihood 2007",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "NAMT neural adaptive muon tomography Zhao github reconstruction 2025",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "Muon tomography experimental open data track hit clusters 2026 scidb zhong.root copperandtungsten T_sand",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon tomography experimental data porous media density saturation Zenodo",
+      "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
+      "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    }
+  ]
 }
