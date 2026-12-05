@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 4,
+  "revision": 5,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "initial_literature_and_data_screening_completed_access_pending",
-    "scope": "Initial public-source inventory recorded; targeted prior-art and actual experimental data access/schema checks remain. No topic freeze, simulation, training or production changes.",
+    "status": "targeted_documentary_followup_completed_file_access_blocked",
+    "scope": "Documentary follow-up linked D001 sample configurations and acquisition descriptions provisionally and strengthened closest prior-art records. No ROOT file bytes, data verification, new claim, topic freeze, simulation or training.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -47,13 +47,15 @@
       "data/README.md",
       "research_context/WORKFLOW.md",
       "literature/INDEX.json",
-      "data/INDEX.json"
+      "data/INDEX.json",
+      "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md"
     ]
   },
   "blockers": [
-    "No final selected scientific question or new demonstrated novelty.",
-    "Real experimental data access/schema and detector specifications not verified.",
+    "No final selected scientific question or demonstrated novelty.",
+    "D001 landing page unreadable in current tool; actual download, ROOT schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown.",
+    "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Verify actual experimental data access, ROOT schema, calibration and acquisition units; review closest full-text prior art and compare candidate questions privately before requesting formal topic approval. No new simulation or training."
+  "next_action": "Obtain an authorized actual D001 file/download path and associated geometry, run/selection and blank/calibration metadata; inspect ROOT schema and independent acquisition units before choosing candidate. In parallel finish version-specific nearest-work audit. No new simulation or training."
 }
