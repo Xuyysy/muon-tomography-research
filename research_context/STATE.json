@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 3,
+  "revision": 4,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "open_topic_screening_pending",
-    "scope": "Updated broad literature and data-access inventory, competing research questions and explicit falsification gates; no formal direction freeze, simulation, training or production modifications.",
+    "status": "initial_literature_and_data_screening_completed_access_pending",
+    "scope": "Initial public-source inventory recorded; targeted prior-art and actual experimental data access/schema checks remain. No topic freeze, simulation, training or production changes.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -55,5 +55,5 @@
     "Real experimental data access/schema and detector specifications not verified.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Begin S0 evidence-based topic exploration and public-data feasibility screening. Consider both modest publishable improvements and high-impact candidates; select scope and target venue by scientific upside, available evidence and proportionate effort. Keep unpublished details private; no new simulation or training."
+  "next_action": "Verify actual experimental data access, ROOT schema, calibration and acquisition units; review closest full-text prior art and compare candidate questions privately before requesting formal topic approval. No new simulation or training."
 }
