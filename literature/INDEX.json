@@ -34,7 +34,7 @@
       "url": "https://chinarxiv.org/items/chinaxiv-202509.00054",
       "evidence_level": "abstract",
       "year": 2025,
-      "note": "Preprint; abstract and selected text reviewed, Bayesian trajectory estimation and experimental imaging; not reproduced. Selected web-rendered sections II–III reviewed: Bayesian angle/displacement trajectory estimation, six Micromegas layers and three sample configurations with 40/40/64 h acquisition; actual files not inspected."
+      "note": "Preprint; abstract and selected text reviewed, Bayesian trajectory estimation and experimental imaging; not reproduced. Selected web-rendered sections II–III reviewed: Bayesian angle/displacement trajectory estimation, six Micromegas layers and three sample configurations with 40/40/64 h acquisition; actual files not inspected. Sections IV.B–C and V checked: large deflection filtering, cavity size discrepancy, uniform-material assumption and proposed MLSD integration; reported only. See paper_notes/S0_DOCUMENTARY_FIRST_20261205.md."
     },
     {
       "id": "L005",
@@ -107,6 +107,14 @@
       "year": 2026,
       "doi": "10.48550/arXiv.2609.00065",
       "note": "Procedural guidance citation, v2 dated 2026-09-02; not domain evidence. Used pinned literature-review and scientific-critical-thinking at 4c84072e38c381581b8217a314211d24cc20a4d3; research-explorer at 744ab2049a7b52ae726c43313468fd518b330980. Lightweight scoping, not systematic review; no scripts or external APIs executed."
+    },
+    {
+      "id": "L013",
+      "title": "A Generalized Muon Trajectory Estimation Algorithm with Energy Loss for Application to Muon Tomography",
+      "url": "https://arxiv.org/abs/1801.07795",
+      "year": 2018,
+      "evidence_level": "abstract",
+      "note": "Abstract reports GMTE for uniform and nonuniform media with energy loss; direct prior-art lead for MuTEA uniform-material limitation. Full text not yet audited."
     }
   ],
   "searches": [

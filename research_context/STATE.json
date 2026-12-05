@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 6,
+  "revision": 7,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "resource_manifest_review_completed_root_inspection_pending",
-    "scope": "D001 publisher file manifest and additional repository resources inspected. D001 ROOT bytes not yet obtained; no new claim, topic freeze, simulation or training.",
+    "status": "documentary_first_candidate_screening",
+    "scope": "Documentary feasibility screening and nearest-prior-art review; raw file acquisition deferred until required by a concrete candidate. No formal topic, new claim, simulation or training.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -49,14 +49,15 @@
       "literature/INDEX.json",
       "data/INDEX.json",
       "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md",
-      "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md"
+      "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md",
+      "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md"
     ]
   },
   "blockers": [
     "No final selected scientific question or demonstrated novelty.",
-    "D001 publisher file manifest available; analysis-environment download and actual ROOT schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown.",
+    "D001 actual schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown. These are conditional validation gates, not blockers to documentary candidate screening.",
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Acquire smallest D001 copperandtungsten.root via authorized transfer; compare listed MD5, compute SHA256, inspect ROOT schema, geometry, run/selection and blank/calibration metadata. Continue version-specific nearest-work audit without waiting on data. No new simulation or training."
+  "next_action": "Compare concrete candidate questions against closest prior art (including heterogeneous-medium GMTE, NAMT/MINT and task-level detection limits); assess documentary observable and validation feasibility, stopping conditions, and publication scope. Request raw files only when a specific question requires them. No simulation or training."
 }

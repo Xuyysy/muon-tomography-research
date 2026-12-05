@@ -1,0 +1,7 @@
+# S0 documentary-first feasibility review — 2026-12-05
+
+Source: MuTEA preprint https://chinarxiv.org/items/chinaxiv-202509.00054 , web-rendered text, sections IV.B–C and V. Dataset https://doi.org/10.57760/sciencedb.j00186.000zw ; indexed dataset description confirms three experimental ROOT files and Micromegas system; direct page remains unreadable in current web view.
+
+Paper reports six X/Y Micromegas layers and coincidence triggering. Three shielded configurations have known sample dimensions; copper canister cavity nominal diameter 8 cm, reconstructed about 6 cm. Authors filter large deflections and assess reconstructed images with gradient and contrast measures. Section V explicitly identifies uniform-material approximation and combining estimated tracks with MLSD as future work. These are reported findings and limitations, not reproduced results or established novelty. Compare earlier heterogeneous-medium GMTE (https://arxiv.org/abs/1801.07795), statistical reconstruction and current NAMT/MINT before proposing any contribution.
+
+At exploratory topic selection, use documentary evidence for provisional observable/geometry/feasibility screening. Do not require raw-file transfer before identifying a concrete question; actual file inspection and license/provenance/calibration checks become necessary when a specific candidate depends on them. Missing event fields, run structure and exact selection remain unknown. No new experiment or claim, no formal topic selection.
