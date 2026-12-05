@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 10,
+  "revision": 11,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "physical_scale_screening_completed_candidate_comparison_pending",
-    "scope": "Deterministic model sensitivity and classical likelihood bounds checked privately at material reference scales; prior-art screening strengthened. No accepted claim, topic freeze, simulation, training or raw data analysis.",
+    "status": "candidate_comparison_completed_geometry_gate_pending",
+    "scope": "Compared concrete candidate tasks and prior-art overlap; deterministic selection-bias screen retained privately. No accepted claim, topic freeze, simulation or training.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -53,7 +53,8 @@
       "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md",
       "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md",
       "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md",
-      "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md"
+      "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md",
+      "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md"
     ]
   },
   "blockers": [
@@ -62,5 +63,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Compare bounded candidate tasks and physical geometry/acceptance feasibility against classical full likelihood, MINT/NAMT, and independent-acquisition detection prior art; reject weak or duplicate directions. See authorized private handoff. No simulation or training."
+  "next_action": "Evaluate top exploratory candidate with documented physical geometry, manufacturable contrast and observable acceptance; compare classical full likelihood and relevant prior art; stop or switch candidate if the gate fails. Private handoff holds ranking and failure conditions. No simulation or training."
 }

@@ -1,0 +1,3 @@
+# S0 candidate comparison status — 2026-12-05
+
+Compared bounded candidate tasks using SELECTION_PROTOCOL. New public literature records L022–L029: GSM, robust reconstruction, RANSAC, multiparametric selection/acceptance, CMADA, precision LSD, absorption bias, MURAVES. Classical likelihood and known-truncation corrections are established baselines, not new contributions. Deterministic screening and unpublished candidate ranking/stop conditions are retained privately. No raw file inspection, new simulations, training, approved topic or accepted scientific claim. Next assess concrete geometry, measurable quantities and feasibility, and prepare a topic review only if the candidate passes the gate.

@@ -178,6 +178,70 @@
       "url": "https://pdg.lbl.gov/2024/AtomicNuclearProperties/index.html",
       "evidence_level": "metadata",
       "note": "Element pages across 2024–2026 editions supply radiation lengths; precise links in paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md."
+    },
+    {
+      "id": "L022",
+      "title": "Statistical Image Reconstruction for Muon Tomography Using a Gaussian Scale Mixture Model",
+      "url": "https://doi.org/10.1109/TNS.2009.2023518",
+      "year": 2009,
+      "evidence_level": "abstract",
+      "note": "LANL abstract: GSM MAP, simulated LROC improvement over Gaussian."
+    },
+    {
+      "id": "L023",
+      "title": "Angle Statistics Reconstruction: a robust reconstruction algorithm for Muon Scattering Tomography",
+      "url": "https://doi.org/10.1088/1748-0221/9/11/p11019",
+      "year": 2014,
+      "evidence_level": "abstract",
+      "note": "Robust reconstruction prior art."
+    },
+    {
+      "id": "L024",
+      "title": "High-resolution structural imaging of volcanoes using improved muon tracking",
+      "url": "https://doi.org/10.1093/gji/ggad269",
+      "year": 2023,
+      "evidence_level": "metadata",
+      "note": "Indexed passages on RANSAC track fitting and instrumental/secondary hits."
+    },
+    {
+      "id": "L025",
+      "title": "Multiparametric approach to the assessment of muon tomographic results for the inspection of a full-scale container",
+      "url": "https://doi.org/10.1140/epjp/s13360-020-00970-z",
+      "year": 2020,
+      "evidence_level": "full_text",
+      "note": "Online sections 4.1–4.2 inspected: cluster cuts, track quality, angular correlation, acceptance and false positives; not full independent reproduction."
+    },
+    {
+      "id": "L026",
+      "title": "Improving Muon-Scattering Material Identification via Coarse Momentum Encoding and Unsupervised Domain Adaptation",
+      "url": "https://arxiv.org/abs/2606.30028",
+      "year": 2026,
+      "evidence_level": "full_text",
+      "note": "HTML abstract and sections 2.1–2.2 inspected: simulated momentum/angle, coarse bins, MMD; no experimental transfer verification."
+    },
+    {
+      "id": "L027",
+      "title": "Precision measurements of Linear Scattering Density using Muon Tomography",
+      "url": "https://arxiv.org/abs/1605.07605v2",
+      "year": 2016,
+      "evidence_level": "abstract",
+      "note": "v2 abstract inspected; indexed PDF passage on large-angle rejection bias, full PDF not audited."
+    },
+    {
+      "id": "L028",
+      "title": "First results on material identification and imaging with a large-volume muon tomography prototype",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0168900209004380",
+      "year": 2009,
+      "evidence_level": "metadata",
+      "note": "Indexed abstract indicates low-momentum absorption underestimates scattering density; direct page inaccessible."
+    },
+    {
+      "id": "L029",
+      "title": "Updates on MURAVES Project at Mt. Vesuvius",
+      "url": "https://doi.org/10.1063/5.0275078",
+      "year": 2025,
+      "evidence_level": "metadata",
+      "note": "Indexed discussion of selection bias and track fit quality."
     }
   ],
   "searches": [
@@ -258,6 +322,12 @@
       "query": "PDG radiation lengths and muon tomography likelihood task detectability exposure independent acquisitions",
       "source": "PDG, arXiv, scholarly/publisher indexes",
       "note": "Material scales and prior-art boundaries; no exhaustive novelty claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon tomography Gaussian scale mixture robust track quality scattering angle selection bias momentum domain adaptation",
+      "source": "LANL, arXiv, publisher pages and search indexes",
+      "note": "Candidate comparison; see paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md."
     }
   ]
 }
