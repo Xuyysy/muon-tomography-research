@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 8,
+  "revision": 9,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "targeted_prior_art_screening_candidate_gate_pending",
-    "scope": "Targeted comparison expands classical resolution, information theory, heterogeneous trajectory and adjacent task-based detectability prior art. No new claim or formal topic.",
+    "status": "bounded_analytic_candidate_screening_private_review",
+    "scope": "Historical E1 checked to avoid duplication; deterministic analytic feasibility screen completed privately. No accepted claim, topic freeze, event generation, training, or raw data analysis.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -51,7 +51,8 @@
       "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md",
       "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md",
       "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md",
-      "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md"
+      "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md",
+      "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md"
     ]
   },
   "blockers": [
@@ -60,5 +61,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Develop bounded task-specific candidate counterexamples and compare with strongest classical likelihood and closest MINT/NAMT work; privately assess falsifiability, physical scope and feasibility before topic approval. Raw data only if required. No simulation or training."
+  "next_action": "Assess whether candidate feasibility survives physically meaningful geometry and measurement uncertainty, compare with strongest classical likelihood and recent MINT/NAMT; use authorized private handoff for candidate details. Abandon weak candidates rather than force novelty. No new simulation or training."
 }
