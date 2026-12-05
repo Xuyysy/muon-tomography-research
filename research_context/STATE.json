@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 9,
+  "revision": 10,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "bounded_analytic_candidate_screening_private_review",
-    "scope": "Historical E1 checked to avoid duplication; deterministic analytic feasibility screen completed privately. No accepted claim, topic freeze, event generation, training, or raw data analysis.",
+    "status": "physical_scale_screening_completed_candidate_comparison_pending",
+    "scope": "Deterministic model sensitivity and classical likelihood bounds checked privately at material reference scales; prior-art screening strengthened. No accepted claim, topic freeze, simulation, training or raw data analysis.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -52,7 +52,8 @@
       "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md",
       "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md",
       "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md",
-      "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md"
+      "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md",
+      "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md"
     ]
   },
   "blockers": [
@@ -61,5 +62,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Assess whether candidate feasibility survives physically meaningful geometry and measurement uncertainty, compare with strongest classical likelihood and recent MINT/NAMT; use authorized private handoff for candidate details. Abandon weak candidates rather than force novelty. No new simulation or training."
+  "next_action": "Compare bounded candidate tasks and physical geometry/acceptance feasibility against classical full likelihood, MINT/NAMT, and independent-acquisition detection prior art; reject weak or duplicate directions. See authorized private handoff. No simulation or training."
 }

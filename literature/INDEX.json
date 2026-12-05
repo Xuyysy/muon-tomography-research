@@ -43,7 +43,7 @@
       "evidence_level": "abstract",
       "year": 2026,
       "doi": "10.48550/arXiv.2606.20180",
-      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only. Mixed-version arXiv rendering: July 10 NAMT selected text describes shared momentum marginalization and conditional open-field response with 3/4 planes. Exact version full-text audit pending."
+      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only. Mixed-version arXiv rendering: July 10 NAMT selected text describes shared momentum marginalization and conditional open-field response with 3/4 planes. Exact version full-text audit pending. Mixed-version arXiv rendering revisited: July 10 body Eq.6 coordinate-factorized conditional shared scale and pixel AUC/CNR metrics; fixed version remains unverified."
     },
     {
       "id": "L006",
@@ -163,6 +163,21 @@
       "year": 2025,
       "evidence_level": "metadata",
       "note": "Indexed passage on vertical blur and limited acceptance."
+    },
+    {
+      "id": "L020",
+      "title": "INFN muon tomography demonstrator: past and recent results with an eye to near-future activities",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335308/",
+      "year": 2018,
+      "evidence_level": "metadata",
+      "note": "Indexed text describes independent sample acquisitions, sensitivity/specificity and exposure variation; full article not audited."
+    },
+    {
+      "id": "L021",
+      "title": "Atomic and Nuclear Properties of Materials (PDG): aluminum, iron, copper, tungsten",
+      "url": "https://pdg.lbl.gov/2024/AtomicNuclearProperties/index.html",
+      "evidence_level": "metadata",
+      "note": "Element pages across 2024–2026 editions supply radiation lengths; precise links in paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md."
     }
   ],
   "searches": [
@@ -237,6 +252,12 @@
       "query": "muon scattering tomography depth ambiguity identifiability spatial resolution task detection nonuniform covariance momentum",
       "source": "Publisher and scholarly web indexes",
       "note": "See paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md; no exhaustive originality assessment."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "PDG radiation lengths and muon tomography likelihood task detectability exposure independent acquisitions",
+      "source": "PDG, arXiv, scholarly/publisher indexes",
+      "note": "Material scales and prior-art boundaries; no exhaustive novelty claim."
     }
   ]
 }
