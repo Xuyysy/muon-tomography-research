@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 1,
+  "revision": 2,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -21,11 +21,19 @@
     "skill_status": "pinned_references_screened_not_native_installed",
     "literature": "literature/README.md",
     "data": "data/README.md",
-    "paper": "paper/README.md"
+    "paper": "paper/README.md",
+    "guide": "research_context/WORKFLOW.md",
+    "records": {
+      "literature": "literature/INDEX.json",
+      "data": "data/INDEX.json",
+      "experiments": "experiments/INDEX.json",
+      "claims": "paper/CLAIMS.json"
+    }
   },
   "engineering": {
     "compute": "Existing external compute capability may be reused only under reviewed task approval and data boundaries; see authorized private handoff for current compute state.",
-    "limits": "No new event or training budget. Historical Geant4 identity/energy/provenance issues remain unresolved; no production change."
+    "limits": "No new event or training budget. Historical Geant4 identity/energy/provenance issues remain unresolved; no production change.",
+    "foundation": "Lightweight public records, workflow guidance, dependency-free validator and synthetic unit tests implemented; hosted CI check pending review. Reuse existing compute backend; no standalone template or additional infrastructure needed for S0."
   },
   "active_task": {
     "id": "S0",
@@ -36,7 +44,10 @@
       "research_questions/SELECTION_PROTOCOL.md",
       "research_context/SKILL_ROUTING.md",
       "literature/README.md",
-      "data/README.md"
+      "data/README.md",
+      "research_context/WORKFLOW.md",
+      "literature/INDEX.json",
+      "data/INDEX.json"
     ]
   },
   "blockers": [
@@ -44,5 +55,5 @@
     "Real experimental data access/schema and detector specifications not verified.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Conduct evidence-based topic exploration and public-data feasibility screening, using task-appropriate reviewed skill guidance; retain only defensible candidates. Keep unapproved unpublished details private. No new simulation or training."
+  "next_action": "Begin S0 evidence-based topic exploration and public-data feasibility screening. Consider both modest publishable improvements and high-impact candidates; select scope and target venue by scientific upside, available evidence and proportionate effort. Keep unpublished details private; no new simulation or training."
 }
