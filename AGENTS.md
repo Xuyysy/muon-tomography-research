@@ -9,6 +9,10 @@ This is the active repository for open research-question exploration, not a cont
 3. If the handoff provides an authorized compute-state index, read it and inspect any newer active-task delivery; reconcile actual expenditure and ambiguous execution before considering another run. No access means unknown compute status, not permission to repeat work.
 4. Summarize accepted evidence, open blockers and one next action. Proposals, executions, tests, independent reviews and accepted scientific claims are distinct.
 
+## On-demand research skills
+
+Consult [research_context/SKILL_ROUTING.md](research_context/SKILL_ROUTING.md) for task-specific research and publication procedures. Prefer direct ChatGPT use of reviewed guidance and authorized tools, not Codex solely to consult a skill. Load only relevant pinned sources and supporting references, under this project's approval and data boundaries. The registry is not a native skill installation; no upstream scripts or paid APIs are authorized by it.
+
 ## Research standard
 
 - Select a specific physically meaningful question before selecting an algorithm. Compare closest prior art and strong classical baselines; define observable inputs, independent validation units, realistic data access, failure criteria and uncertainty.
