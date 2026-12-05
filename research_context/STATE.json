@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 2,
+  "revision": 3,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -33,7 +33,7 @@
   "engineering": {
     "compute": "Existing external compute capability may be reused only under reviewed task approval and data boundaries; see authorized private handoff for current compute state.",
     "limits": "No new event or training budget. Historical Geant4 identity/energy/provenance issues remain unresolved; no production change.",
-    "foundation": "Lightweight public records, workflow guidance, dependency-free validator and synthetic unit tests implemented; hosted CI check pending review. Reuse existing compute backend; no standalone template or additional infrastructure needed for S0."
+    "foundation": "Ready for lightweight S0 research: record indexes, workflow, dependency-free checks and nine synthetic test cases. Initial foundation CI verified successful at eae5905346bd42b54b40d73bf69835303787c84c (run 47490132159); check current HEAD CI separately. No scientific validation, external-storage check, or new simulation. No separate template or additional infrastructure needed for S0."
   },
   "active_task": {
     "id": "S0",
