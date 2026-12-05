@@ -34,7 +34,7 @@
       "url": "https://chinarxiv.org/items/chinaxiv-202509.00054",
       "evidence_level": "abstract",
       "year": 2025,
-      "note": "Preprint; abstract and selected text reviewed, Bayesian trajectory estimation and experimental imaging; not reproduced."
+      "note": "Preprint; abstract and selected text reviewed, Bayesian trajectory estimation and experimental imaging; not reproduced. Selected web-rendered sections II–III reviewed: Bayesian angle/displacement trajectory estimation, six Micromegas layers and three sample configurations with 40/40/64 h acquisition; actual files not inspected."
     },
     {
       "id": "L005",
@@ -43,7 +43,7 @@
       "evidence_level": "abstract",
       "year": 2026,
       "doi": "10.48550/arXiv.2606.20180",
-      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only."
+      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only. Mixed-version arXiv rendering: July 10 NAMT selected text describes shared momentum marginalization and conditional open-field response with 3/4 planes. Exact version full-text audit pending."
     },
     {
       "id": "L006",
@@ -52,7 +52,7 @@
       "evidence_level": "metadata",
       "year": 2026,
       "doi": "10.1016/j.nima.2026.171923",
-      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established."
+      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established. Indexed publisher passages now describe Gaussian angle/displacement neural field and small-object detection-limit benchmark, including real Padova data; actual article page/code/data not inspected."
     },
     {
       "id": "L007",
@@ -61,7 +61,7 @@
       "evidence_level": "metadata",
       "year": 2026,
       "doi": "10.1016/j.nima.2026.171797",
-      "note": "Publisher search excerpts: hybrid simulated and experimental noise training; not full text."
+      "note": "Publisher search excerpts: hybrid simulated and experimental noise training; not full text. Publisher indexed text describes experimental-noise augmentation and random-seed event groups; independent acquisition not established."
     },
     {
       "id": "L008",
@@ -169,6 +169,12 @@
       "query": "muon tomography experimental data porous media density saturation Zenodo",
       "source": "Web search, publisher and repository indexes, arXiv/ChinaRxiv abstracts",
       "note": "Exploratory ranked results; no exhaustive database coverage or originality claim."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "D001 Science Data Bank exact DOI and filenames; MuTEA experimental setup/acquisition; NAMT July text; MINT detection limits and real data; public experimental track availability",
+      "source": "Web search, Science Data Bank, ChinaRxiv, arXiv, publisher indexed passages and tool documentation",
+      "note": "Targeted follow-up. See paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md. Full-file access and complete version-specific prior-art audit pending."
     }
   ]
 }
