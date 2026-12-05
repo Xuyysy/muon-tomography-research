@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "D001",
+      "kind": "experimental",
+      "source": "https://doi.org/10.57760/sciencedb.j00186.000zw",
+      "status": "lead_only",
+      "license": "unverified",
+      "limitations": "Public metadata lead; actual download, file integrity, observable fields and suitability not checked.",
+      "files": []
+    }
+  ]
+}
