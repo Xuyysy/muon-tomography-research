@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 5,
+  "revision": 6,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "targeted_documentary_followup_completed_file_access_blocked",
-    "scope": "Documentary follow-up linked D001 sample configurations and acquisition descriptions provisionally and strengthened closest prior-art records. No ROOT file bytes, data verification, new claim, topic freeze, simulation or training.",
+    "status": "resource_manifest_review_completed_root_inspection_pending",
+    "scope": "D001 publisher file manifest and additional repository resources inspected. D001 ROOT bytes not yet obtained; no new claim, topic freeze, simulation or training.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -48,14 +48,15 @@
       "research_context/WORKFLOW.md",
       "literature/INDEX.json",
       "data/INDEX.json",
-      "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md"
+      "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md",
+      "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md"
     ]
   },
   "blockers": [
     "No final selected scientific question or demonstrated novelty.",
-    "D001 landing page unreadable in current tool; actual download, ROOT schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown.",
+    "D001 publisher file manifest available; analysis-environment download and actual ROOT schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown.",
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Obtain an authorized actual D001 file/download path and associated geometry, run/selection and blank/calibration metadata; inspect ROOT schema and independent acquisition units before choosing candidate. In parallel finish version-specific nearest-work audit. No new simulation or training."
+  "next_action": "Acquire smallest D001 copperandtungsten.root via authorized transfer; compare listed MD5, compute SHA256, inspect ROOT schema, geometry, run/selection and blank/calibration metadata. Continue version-specific nearest-work audit without waiting on data. No new simulation or training."
 }
