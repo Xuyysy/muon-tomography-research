@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 7,
+  "revision": 8,
   "as_of": "2026-12-05",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "documentary_first_candidate_screening",
-    "scope": "Documentary feasibility screening and nearest-prior-art review; raw file acquisition deferred until required by a concrete candidate. No formal topic, new claim, simulation or training.",
+    "status": "targeted_prior_art_screening_candidate_gate_pending",
+    "scope": "Targeted comparison expands classical resolution, information theory, heterogeneous trajectory and adjacent task-based detectability prior art. No new claim or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -50,7 +50,8 @@
       "data/INDEX.json",
       "paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md",
       "paper_notes/S0_DATA_RESOURCE_FOLLOWUP_20261205.md",
-      "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md"
+      "paper_notes/S0_DOCUMENTARY_FIRST_20261205.md",
+      "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md"
     ]
   },
   "blockers": [
@@ -59,5 +60,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Compare concrete candidate questions against closest prior art (including heterogeneous-medium GMTE, NAMT/MINT and task-level detection limits); assess documentary observable and validation feasibility, stopping conditions, and publication scope. Request raw files only when a specific question requires them. No simulation or training."
+  "next_action": "Develop bounded task-specific candidate counterexamples and compare with strongest classical likelihood and closest MINT/NAMT work; privately assess falsifiability, physical scope and feasibility before topic approval. Raw data only if required. No simulation or training."
 }

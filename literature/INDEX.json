@@ -52,7 +52,7 @@
       "evidence_level": "metadata",
       "year": 2026,
       "doi": "10.1016/j.nima.2026.171923",
-      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established. Indexed publisher passages now describe Gaussian angle/displacement neural field and small-object detection-limit benchmark, including real Padova data; actual article page/code/data not inspected."
+      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established. Indexed publisher passages now describe Gaussian angle/displacement neural field and small-object detection-limit benchmark, including real Padova data; actual article page/code/data not inspected. Indexed text explicitly distinguishes homogeneous offset factors from heterogeneous depth-weighted moments; full-text/implementation audit pending."
     },
     {
       "id": "L007",
@@ -115,6 +115,54 @@
       "year": 2018,
       "evidence_level": "abstract",
       "note": "Abstract reports GMTE for uniform and nonuniform media with energy loss; direct prior-art lead for MuTEA uniform-material limitation. Full text not yet audited."
+    },
+    {
+      "id": "L014",
+      "title": "Preliminary frequency-domain analysis for the reconstructed spatial resolution of muon tomography",
+      "url": "https://ohiostate.elsevierpure.com/en/publications/preliminary-frequency-domain-analysis-for-the-reconstructed-spati/",
+      "year": 2014,
+      "evidence_level": "abstract",
+      "note": "Frequency-domain spatial resolution analysis."
+    },
+    {
+      "id": "L015",
+      "title": "Optimizing geophysical muon radiography using information theory",
+      "url": "https://academic.oup.com/gji/article/220/2/1078/5613956",
+      "year": 2020,
+      "evidence_level": "metadata",
+      "note": "Indexed passages on information and hypothesis tests; full page inaccessible."
+    },
+    {
+      "id": "L016",
+      "title": "Performance evaluation of cosmic ray muon trajectory estimation algorithms",
+      "url": "https://doi.org/10.1063/5.0174796",
+      "year": 2023,
+      "evidence_level": "metadata",
+      "note": "Indexed publisher text on generalized scattering/displacement moments."
+    },
+    {
+      "id": "L017",
+      "title": "Scattering-Based Machine Learning Algorithms for Momentum Estimation in Muon Tomography",
+      "url": "https://www.mdpi.com/2571-712X/8/2/43",
+      "year": 2025,
+      "evidence_level": "metadata",
+      "note": "Indexed text on hit-based momentum inference and instrument constraints."
+    },
+    {
+      "id": "L018",
+      "title": "Analysis of Fourier-domain task-based detectability index in tomosynthesis and cone-beam CT in relation to human observer performance",
+      "url": "https://doi.org/10.1118/1.3560428",
+      "year": 2011,
+      "evidence_level": "abstract",
+      "note": "Adjacent task-based imaging methodology."
+    },
+    {
+      "id": "L019",
+      "title": "Muon portable imager for counter-terrorism—MuPIC",
+      "url": "https://doi.org/10.1063/5.0287942",
+      "year": 2025,
+      "evidence_level": "metadata",
+      "note": "Indexed passage on vertical blur and limited acceptance."
     }
   ],
   "searches": [
@@ -183,6 +231,12 @@
       "query": "D001 Science Data Bank exact DOI and filenames; MuTEA experimental setup/acquisition; NAMT July text; MINT detection limits and real data; public experimental track availability",
       "source": "Web search, Science Data Bank, ChinaRxiv, arXiv, publisher indexed passages and tool documentation",
       "note": "Targeted follow-up. See paper_notes/S0_DATA_AND_PRIOR_ART_20261205.md. Full-file access and complete version-specific prior-art audit pending."
+    },
+    {
+      "date": "2026-12-05",
+      "query": "muon scattering tomography depth ambiguity identifiability spatial resolution task detection nonuniform covariance momentum",
+      "source": "Publisher and scholarly web indexes",
+      "note": "See paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md; no exhaustive originality assessment."
     }
   ]
 }

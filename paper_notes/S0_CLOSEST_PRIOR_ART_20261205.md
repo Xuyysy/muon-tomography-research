@@ -1,0 +1,11 @@
+# Targeted prior-art comparison — 2026-12-05
+Documentary screening only; no new scientific claims or execution.
+- Yu et al. (2014), https://ohiostate.elsevierpure.com/en/publications/preliminary-frequency-domain-analysis-for-the-reconstructed-spati/ : abstract describes frequency-domain resolution analysis adapted to scattering tomography. Generic resolution analysis is not a novel contribution.
+- https://academic.oup.com/gji/article/220/2/1078/5613956 : indexed passages describe information-theoretic optimization and hypothesis testing in geophysical muon radiography. Full page inaccessible; transmission context is not direct equivalence to scattering tomography.
+- https://doi.org/10.1063/5.0174796 : indexed publisher text describes generalized scattering/displacement moments in homogeneous and nonuniform media. Extends prior GMTE comparison.
+- https://www.mdpi.com/2571-712X/8/2/43 : indexed text describes ML momentum inference from hits in known scattering material, including efficiency/resolution. Do not presume momentum labels available in experimental data.
+- https://doi.org/10.1016/j.nima.2026.171923 : indexed text explicitly distinguishes homogeneous L/2 and L^2/3 covariance factors from depth-weighted integrals in heterogeneous material. Also reports small-object detection and grid refinement at fixed track budget. Full-text/code audit remains needed; do not claim depth-weighting itself is new or infer implementation details from excerpts.
+- https://doi.org/10.1118/1.3560428 : adjacent CT task-based detectability framework with angular extent and sampling comparisons. Not direct muon evidence; relevant methodological comparator.
+- https://doi.org/10.1063/5.0287942 : indexed publisher passage reports blur in vertical projections due to limited cosmic-ray angles and acceptance.
+- https://arxiv.org/abs/2606.20180 : abstract/selected indexing available; version-specific HTML retrieval unsuccessful. Prior NAMT/RHMT audit remains incomplete.
+Search scope: scattering depth ambiguity, spatial resolution, angular acceptance, task-based detection, nonuniform covariance, momentum estimation. No exhaustive novelty claim. Prioritize falsifiable task-specific candidate and strongest classical comparator; obtain raw data only if required by that task. No simulations/training or formal topic approval.
