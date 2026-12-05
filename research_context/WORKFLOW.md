@@ -1,6 +1,6 @@
 # Lightweight research workflow
 
-Use the minimum useful record for the actual work. The goal is a publishable, bounded contribution, not a large management system. No predetermined journal tier, complex infrastructure, exhaustive literature survey, or formal theory is required unless the question needs it.
+Use the minimum useful record for the actual work. The goal is a publishable, bounded contribution, not a large management system. Aim for publishability with proportionate effort, without capping scientific ambition: retain high-impact candidates if the data, novelty and feasibility justify them. Select the journal after examining actual results; a higher target warrants stronger validation where needed. No predetermined journal tier, complex infrastructure, exhaustive literature survey, or formal theory is required unless the question needs it.
 
 1. **Choose:** identify a specific gap, feasible data, relevant comparator and plausible paper scope. Keep unpublished topic details private. Record why the candidate is worth a small check and what result would make it unpromising.
 2. **Read:** use the relevant pinned skill, public primary sources and available scholarly tools. Add important works to literature/INDEX.json and verified BibTeX to literature/references.bib. Record the actual evidence read, not assumed full-text access. Search notes may be short.
@@ -20,3 +20,7 @@ Use the minimum useful record for the actual work. The goal is a publishable, bo
 Copy only AGENTS.md, this guide, the generic index formats, validation script/tests and selected skill references; reset all indexes, project identity, formal topic, accepted claims and task status. Do not copy existing budgets, data, old scientific results or project-specific references. Domain-specific skills and environment can be swapped as needed.
 
 No dependency manager, external storage, manuscript compiler or orchestration service is required at this stage. Add only when a concrete research task needs it. The validator is a lightweight consistency check, not scientific certification or an execution scheduler.
+
+## Basic checks
+
+Run `python3 tools/check_research.py` and `python3 -m unittest discover -s tests -v`. GitHub-hosted CI runs both without installing third-party Python packages or generating scientific data. It checks local paths/hashes, record IDs, reference consistency and a small set of status conditions; source commit existence, external files, resource approval, prior-art completeness and the substance of claims still need human/assistant review. Tests use temporary synthetic fixtures only.
