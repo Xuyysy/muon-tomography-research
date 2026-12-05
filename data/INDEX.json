@@ -7,7 +7,25 @@
       "source": "https://doi.org/10.57760/sciencedb.j00186.000zw",
       "status": "lead_only",
       "license": "unverified",
-      "limitations": "Public metadata lead; actual download, file integrity, observable fields and suitability not checked.",
+      "limitations": "Public Science Data Bank search index lists zhong.root, copperandtungsten.root, T_sand.root and detector plane, x/y hit, amplitude, cluster channel count, z fields. Landing page not extractable and DOI fetch failed; actual access, license, schema, calibration, run units and file hashes unverified. No download.",
+      "files": []
+    },
+    {
+      "id": "D002",
+      "kind": "experimental",
+      "source": "https://zenodo.org/records/15542006",
+      "status": "lead_only",
+      "license": "CC BY 4.0 (record metadata)",
+      "limitations": "Public metadata; files explicitly restricted. Raw coincident timestamp/channel/pulse height and weather data described; no access verified.",
+      "files": []
+    },
+    {
+      "id": "D003",
+      "kind": "experimental",
+      "source": "https://zenodo.org/records/18485598",
+      "status": "lead_only",
+      "license": "CC BY 4.0 (record metadata)",
+      "limitations": "Public metadata; files explicitly restricted. Time/channel/MCA histogram fields described. No access verified.",
       "files": []
     }
   ]
