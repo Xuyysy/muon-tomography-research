@@ -242,6 +242,37 @@
       "year": 2025,
       "evidence_level": "metadata",
       "note": "Indexed discussion of selection bias and track fit quality."
+    },
+    {
+      "id": "L030",
+      "title": "Research on rapid imaging with cosmic ray muon scattering tomography",
+      "url": "https://doi.org/10.1038/s41598-023-47023-w",
+      "evidence_level": "full_text",
+      "note": "Online article reports detector active area, spatial resolution, trigger-plane separation and effective count rate. Exact tracker and trigger geometry not established.",
+      "year": 2023
+    },
+    {
+      "id": "L031",
+      "title": "Development and field validation of the high-resolution muon radiography and muon tomography instruments based on large-area micromegas detectors",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0168900226009678",
+      "evidence_level": "metadata",
+      "note": "Indexed abstract reports large-area detector and field validation; full page inaccessible.",
+      "year": 2026
+    },
+    {
+      "id": "L032",
+      "title": "Muon Tomography of the Interior of a Reinforced Concrete Block: First Experimental Proof of Concept",
+      "url": "https://doi.org/10.1007/s10921-021-00797-3",
+      "evidence_level": "metadata",
+      "note": "Indexed text reports experimental depth artefacts and limited angular coverage.",
+      "year": 2021
+    },
+    {
+      "id": "L033",
+      "title": "Thue-Morse sequence",
+      "url": "https://encyclopediaofmath.org/wiki/Thue%E2%80%93Morse_sequence",
+      "evidence_level": "metadata",
+      "note": "Classical equal-power-sum construction, not a new mathematical result."
     }
   ],
   "searches": [
@@ -328,6 +359,12 @@
       "query": "muon tomography Gaussian scale mixture robust track quality scattering angle selection bias momentum domain adaptation",
       "source": "LANL, arXiv, publisher pages and search indexes",
       "note": "Candidate comparison; see paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md."
+    },
+    {
+      "date": "2026-12-06",
+      "query": "muon scattering tomography Micromegas detector geometry layered material identifiability equal scattering moments",
+      "source": "Publisher pages and search indexes, Encyclopedia of Mathematics",
+      "note": "Documented geometry anchors and established mathematical prior art; no exhaustive novelty claim."
     }
   ]
 }

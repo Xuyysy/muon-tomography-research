@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 11,
-  "as_of": "2026-12-05",
+  "revision": 12,
+  "as_of": "2026-12-06",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
   "formal_topic": null,
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "candidate_comparison_completed_geometry_gate_pending",
-    "scope": "Compared concrete candidate tasks and prior-art overlap; deterministic selection-bias screen retained privately. No accepted claim, topic freeze, simulation or training.",
+    "status": "reference_geometry_screening_completed_independent_candidate_review_pending",
+    "scope": "Documented reference geometry, manufacturable candidate and deterministic model-only integration screened privately. Numerical and physical transfer limitations remain. No accepted claim or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -54,7 +54,8 @@
       "paper_notes/S0_CLOSEST_PRIOR_ART_20261205.md",
       "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md",
       "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md",
-      "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md"
+      "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md",
+      "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md"
     ]
   },
   "blockers": [
@@ -63,5 +64,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Evaluate top exploratory candidate with documented physical geometry, manufacturable contrast and observable acceptance; compare classical full likelihood and relevant prior art; stop or switch candidate if the gate fails. Private handoff holds ranking and failure conditions. No simulation or training."
+  "next_action": "Prepare independent candidate critique of physical transfer, novelty against closest prior art, strong baseline and feasible validation. Private handoff holds details. If insufficient scientific increment or unavailable observables, switch to alternate candidate; no new simulation or training."
 }
