@@ -1,0 +1,7 @@
+# S0 critical review status — 2026-12-12
+
+Reconciled intervening main commit 9439e5d0aeec77261bb1820fe93fa4c88272268d (SKILL_ROUTING.md only; CI 48275210322 successful; STATE revision unchanged). Reviewed pinned scientific-critical-thinking skill (K-Dense-AI/scientific-agent-skills 4c84072e38c381581b8217a314211d24cc20a4d3); no upstream code execution.
+
+Read fixed NAMT source 35b91bf75ed50ed279c0ce973ac458193c543dea: README, namt/contrast.py, namt/methods/namt.py. Conditional likelihood factorizes residual coordinates given shared scattering scale; marginalizes the scale and uses a calibrated response, estimated incident chord, TV regularization and depth-integrated output. README states realizations sampled from shared simulation pools. No reproduction; correspondence to mixed-version arXiv rendering remains unresolved. MINT abstract and publisher index revisited; full text still not audited.
+
+Private candidate critique identifies material uncertainty from extrapolated incident trajectories and the difference between latent true paths and actual detector hits. Prior deterministic lower bounds remain conditional model calculations, not real exposure forecasts. Unpublished details retained in authorized private handoff. No raw data analysis, new simulation, training, new accepted scientific claims or formal topic. Prepare bounded independent review; no execution authorization. If independent review finds insufficient novelty or infeasible observables, deprioritize candidate and explore alternatives.

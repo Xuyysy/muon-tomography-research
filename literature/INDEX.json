@@ -40,10 +40,10 @@
       "id": "L005",
       "title": "Nuisance-Aware Muon Tomography",
       "url": "https://arxiv.org/abs/2606.20180",
-      "evidence_level": "abstract",
+      "evidence_level": "code_inspected",
       "year": 2026,
       "doi": "10.48550/arXiv.2606.20180",
-      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only. Mixed-version arXiv rendering: July 10 NAMT selected text describes shared momentum marginalization and conditional open-field response with 3/4 planes. Exact version full-text audit pending. Mixed-version arXiv rendering revisited: July 10 body Eq.6 coordinate-factorized conditional shared scale and pixel AUC/CNR metrics; fixed version remains unverified."
+      "note": "Preprint version title changed from Raw-Hit Muon Tomography; abstract and selected text only. Mixed-version arXiv rendering: July 10 NAMT selected text describes shared momentum marginalization and conditional open-field response with 3/4 planes. Exact version full-text audit pending. Mixed-version arXiv rendering revisited: July 10 body Eq.6 coordinate-factorized conditional shared scale and pixel AUC/CNR metrics; fixed version remains unverified. 2026-12-12 fixed repository 35b91bf75ed50ed279c0ce973ac458193c543dea README, namt/contrast.py and namt/methods/namt.py read; diagonal conditional Gaussian coordinates with shared momentum-scale integration, estimated upstream chord and blank response; README states five realizations sampled from shared simulation pools. No execution or reproduction; version match to mixed arXiv rendering unresolved."
     },
     {
       "id": "L006",
@@ -52,7 +52,7 @@
       "evidence_level": "metadata",
       "year": 2026,
       "doi": "10.1016/j.nima.2026.171923",
-      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established. Indexed publisher passages now describe Gaussian angle/displacement neural field and small-object detection-limit benchmark, including real Padova data; actual article page/code/data not inspected. Indexed text explicitly distinguishes homogeneous offset factors from heterogeneous depth-weighted moments; full-text/implementation audit pending."
+      "note": "Search excerpts describe neural field and angle-displacement covariance; DOI page fetch failed; full text not established. Indexed publisher passages now describe Gaussian angle/displacement neural field and small-object detection-limit benchmark, including real Padova data; actual article page/code/data not inspected. Indexed text explicitly distinguishes homogeneous offset factors from heterogeneous depth-weighted moments; full-text/implementation audit pending. 2026-12-12 publisher abstract/index passages revisited; two simulated and one experimental benchmarks and fixed-budget small-target study, full-text audit still incomplete."
     },
     {
       "id": "L007",
@@ -365,6 +365,12 @@
       "query": "muon scattering tomography Micromegas detector geometry layered material identifiability equal scattering moments",
       "source": "Publisher pages and search indexes, Encyclopedia of Mathematics",
       "note": "Documented geometry anchors and established mathematical prior art; no exhaustive novelty claim."
+    },
+    {
+      "date": "2026-12-12",
+      "query": "muon scattering tomography depth ambiguity layer arrangement identifiability finite angular acceptance and latest MINT/NAMT",
+      "source": "Web publisher and arXiv search; fixed NAMT source inspection via GitHub",
+      "note": "Read-only critical review; see paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md; no exhaustive originality assessment."
     }
   ]
 }

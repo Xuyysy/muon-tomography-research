@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 12,
-  "as_of": "2026-12-06",
+  "revision": 13,
+  "as_of": "2026-12-12",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
   "formal_topic": null,
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "reference_geometry_screening_completed_independent_candidate_review_pending",
-    "scope": "Documented reference geometry, manufacturable candidate and deterministic model-only integration screened privately. Numerical and physical transfer limitations remain. No accepted claim or formal topic.",
+    "status": "critical_candidate_review_completed_independent_review_prepared",
+    "scope": "Reconciled skills registry update; reviewed pinned NAMT code and candidate-specific measurement assumptions. Private critical review completed; independent review not performed. No accepted claim, formal topic, simulation or training.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -55,7 +55,8 @@
       "paper_notes/S0_ANALYTIC_FEASIBILITY_STATUS_20261205.md",
       "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md",
       "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md",
-      "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md"
+      "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md",
+      "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md"
     ]
   },
   "blockers": [
@@ -64,5 +65,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Prepare independent candidate critique of physical transfer, novelty against closest prior art, strong baseline and feasible validation. Private handoff holds details. If insufficient scientific increment or unavailable observables, switch to alternate candidate; no new simulation or training."
+  "next_action": "Use a bounded independent read-only candidate critique if materially helpful (user manually sends prepared instruction); assess novelty, latent-path observability, feasible validation and stopping criteria. If independent review unavailable continue ChatGPT-led alternative screening without blocking. No simulation, training or topic freeze."
 }
