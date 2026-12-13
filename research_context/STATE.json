@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 13,
-  "as_of": "2026-12-12",
+  "revision": 14,
+  "as_of": "2026-12-13",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
   "formal_topic": null,
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "critical_candidate_review_completed_independent_review_prepared",
-    "scope": "Reconciled skills registry update; reviewed pinned NAMT code and candidate-specific measurement assumptions. Private critical review completed; independent review not performed. No accepted claim, formal topic, simulation or training.",
+    "status": "real_data_intake_reviewed_physical_contract_pending",
+    "scope": "Independent critique core comparison confirmed; broad depth candidate deferred, one D001 experimental file intake reviewed within bounded descriptive scope. No formal topic or accepted scientific claim.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -56,14 +56,15 @@
       "paper_notes/S0_PHYSICAL_SCALE_STATUS_20261205.md",
       "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md",
       "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md",
-      "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md"
+      "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md",
+      "paper_notes/S0_REAL_DATA_INTAKE_STATUS_20261213.md"
     ]
   },
   "blockers": [
     "No final selected scientific question or demonstrated novelty.",
-    "D001 actual schema, license, calibration and independent acquisitions not verified; mentor detector specifications unknown. These are conditional validation gates, not blockers to documentary candidate screening.",
+    "D001 bounded schema inspection accepted; physical slot mapping, coordinate and signal units, candidate association, calibration, independent acquisition units, license and durable raw access unresolved.",
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Use a bounded independent read-only candidate critique if materially helpful (user manually sends prepared instruction); assess novelty, latent-path observability, feasible validation and stopping criteria. If independent review unavailable continue ChatGPT-led alternative screening without blocking. No simulation, training or topic freeze."
+  "next_action": "Resolve D001 physical data contract using publisher documentation and source contact if necessary. If supported, propose bounded projection-specific held-out measurement quality comparison with strong geometry-only baseline and separate file-position holdouts (not independent runs); stop if semantics or usable support cannot be established. See authorized private handoff. No further raw-read budget, simulation or training authorized by intake review."
 }
