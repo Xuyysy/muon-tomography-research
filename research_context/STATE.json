@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 14,
+  "revision": 15,
   "as_of": "2026-12-13",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "real_data_intake_reviewed_physical_contract_pending",
-    "scope": "Independent critique core comparison confirmed; broad depth candidate deferred, one D001 experimental file intake reviewed within bounded descriptive scope. No formal topic or accepted scientific claim.",
+    "status": "documentary_contract_partial_candidate_multiplicity_diagnostic_pending",
+    "scope": "Publisher metadata and related detector configurations cross-checked; existing bounded summary reexamined privately. Exact D001 physical mapping and candidate semantics unresolved. No accepted scientific claim or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -57,14 +57,15 @@
       "paper_notes/S0_CANDIDATE_COMPARISON_STATUS_20261205.md",
       "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md",
       "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md",
-      "paper_notes/S0_REAL_DATA_INTAKE_STATUS_20261213.md"
+      "paper_notes/S0_REAL_DATA_INTAKE_STATUS_20261213.md",
+      "paper_notes/S0_D001_DOCUMENTARY_STATUS_20261213.md"
     ]
   },
   "blockers": [
     "No final selected scientific question or demonstrated novelty.",
-    "D001 bounded schema inspection accepted; physical slot mapping, coordinate and signal units, candidate association, calibration, independent acquisition units, license and durable raw access unresolved.",
+    "D001 license stated in publisher index; exact slot mapping, units, candidate association/encoding, alignment, independent acquisition and durable raw access unresolved.",
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Resolve D001 physical data contract using publisher documentation and source contact if necessary. If supported, propose bounded projection-specific held-out measurement quality comparison with strong geometry-only baseline and separate file-position holdouts (not independent runs); stop if semantics or usable support cannot be established. See authorized private handoff. No further raw-read budget, simulation or training authorized by intake review."
+  "next_action": "Seek D001 file-specific documentation; propose a bounded descriptive candidate-multiplicity diagnostic using the same previously sampled entries, only after new read authorization. Distinguish encoded aliases from other multiplicity mechanisms without inferring causality or physical units. If supported, proceed to projection-specific held-out prediction with strong baselines. No simulation, training or formal topic freeze."
 }

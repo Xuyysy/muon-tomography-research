@@ -273,6 +273,30 @@
       "url": "https://encyclopediaofmath.org/wiki/Thue%E2%80%93Morse_sequence",
       "evidence_level": "metadata",
       "note": "Classical equal-power-sum construction, not a new mathematical result."
+    },
+    {
+      "id": "L034",
+      "title": "基于大面积Micromegas探测器的缪子成像装置研究进展",
+      "url": "https://indico.pnp.ustc.edu.cn/event/3979/contributions/28261/attachments/10421/16259/20250822-%E4%B8%8B%E5%8D%88-%E4%B8%93%E9%A2%987-%E5%9F%BA%E4%BA%8E%E5%A4%A7%E9%9D%A2%E7%A7%AFMicromegas%E6%8E%A2%E6%B5%8B%E5%99%A8%E7%9A%84%E7%BC%AA%E5%AD%90%E6%88%90%E5%83%8F%E8%A3%85%E7%BD%AE%E7%A0%94%E7%A9%B6%E8%BF%9B%E5%B1%95-%E7%AC%AC%E5%8D%81%E4%B8%89%E5%B1%8A%E5%85%A8%E5%9B%BD%E5%85%88%E8%BF%9B%E6%B0%94%E4%BD%93%E6%8E%A2%E6%B5%8B%E5%99%A8%E7%A0%94%E8%AE%A8%E4%BC%9A-scan.pdf",
+      "year": 2025,
+      "evidence_level": "full_text",
+      "note": "Conference slide text p13 reports eight-layer 60 cm square tomography system and encoded multiplexed waveform readout. Screenshot retrieval failed. Dataset-specific correspondence not established."
+    },
+    {
+      "id": "L035",
+      "title": "FIGURES: A Versatile Readout System for High-Granularity Muography Detectors",
+      "url": "https://doi.org/10.1109/TNS.2025.3595527",
+      "year": 2025,
+      "evidence_level": "full_text",
+      "note": "Accepted manuscript extracted text II, V.B, VI.C: encoded strip mapping, ROOT conversion, reference-track residual/charge centroid and comparisons of multiplexing ratios. Screenshot unavailable. Specific dataset configuration not established."
+    },
+    {
+      "id": "L036",
+      "title": "A High-Compression-Ratio Channel-Multiplexing Method for Micropattern Gaseous Detectors",
+      "url": "https://doi.org/10.1109/TNS.2025.3537159",
+      "year": 2025,
+      "evidence_level": "metadata",
+      "note": "Indexed prior art on strip encoding and high compression; full paper not audited."
     }
   ],
   "searches": [
@@ -371,6 +395,12 @@
       "query": "muon scattering tomography depth ambiguity layer arrangement identifiability finite angular acceptance and latest MINT/NAMT",
       "source": "Web publisher and arXiv search; fixed NAMT source inspection via GitHub",
       "note": "Read-only critical review; see paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md; no exhaustive originality assessment."
+    },
+    {
+      "date": "2026-12-13",
+      "query": "D001 dataset description eight-layer Micromegas FIGURES encoded multiplexing hit cluster ROOT data contract",
+      "source": "Science Data Bank indexed publisher description; ChinaRxiv; USTC conference material; accepted manuscript text",
+      "note": "Direct dataset page unavailable, screenshot calls failed. Documentary evidence not proof of exact file configuration."
     }
   ]
 }
