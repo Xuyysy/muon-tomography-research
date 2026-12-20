@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 16,
+  "revision": 17,
   "as_of": "2026-12-20",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "candidate_diagnostic_reviewed_physical_contract_pending",
-    "scope": "Bounded same-sample diagnostic reviewed; structured candidate ambiguity and heterogeneous projection patterns observed descriptively. Persistent private storage recovery reported and metadata verified. Exact physical mapping and association unresolved; no accepted physical claim or formal topic.",
+    "status": "ambiguity_prior_art_screened_file_contract_pending",
+    "scope": "Closest readout ambiguity and track-fit precedents reviewed; same-delivery aggregate reanalysis only. Generic disambiguation/leave-one-out is not itself new. File-specific physical validation/labels remain unresolved; no new accepted physical claim or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -59,7 +59,8 @@
       "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md",
       "paper_notes/S0_REAL_DATA_INTAKE_STATUS_20261213.md",
       "paper_notes/S0_D001_DOCUMENTARY_STATUS_20261213.md",
-      "paper_notes/S0_D001_CANDIDATE_DIAGNOSTIC_STATUS_20261220.md"
+      "paper_notes/S0_D001_CANDIDATE_DIAGNOSTIC_STATUS_20261220.md",
+      "paper_notes/S0_D001_AMBIGUITY_PRIOR_ART_20261220.md"
     ]
   },
   "blockers": [
@@ -68,5 +69,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Seek D001 file-specific documentation and closely compare prior art on multiplexed-hit ambiguity. Evaluate a separately approved projection-specific held-out prediction feasibility test with simple baselines; no additional raw reads, simulations, training or formal topic freeze without required approval."
+  "next_action": "Seek D001 file-specific decoding/coordinate/layer documentation and independent reference/validation data; conditional small one-axis held-out prediction feasibility test only after scoped read approval, with strong classical baselines, target-layer exclusion, pseudo-label limitations and negative controls. Stop if no credible validation or incremental value; no new raw reads, simulation, training or topic freeze."
 }
