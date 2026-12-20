@@ -322,6 +322,54 @@
       "year": 2025,
       "evidence_level": "full_text",
       "note": "Selected publisher text III.B/C: single-channel non-uniqueness and other-three-layer reference fit for resolution. Mobile transmission configuration, not file-specific validation."
+    },
+    {
+      "id": "L040",
+      "title": "Muography of different structures using muon scattering and absorption algorithms",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6335307/",
+      "year": 2019,
+      "evidence_level": "full_text",
+      "note": "Source identification section: fixed exposure datasets, efficiency/false alarm vs threshold; task detection/time is established."
+    },
+    {
+      "id": "L041",
+      "title": "Muon imaging for illicit cargo detection: a simulation-based study",
+      "url": "https://doi.org/10.1088/1748-0221/20/06/P06053",
+      "year": 2025,
+      "evidence_level": "abstract",
+      "note": "Indexed abstract/sections: combined scattering and absorption, two-stage scan; generic fusion/rapid screening not novel."
+    },
+    {
+      "id": "L042",
+      "title": "Full Characterization of a Mock Nuclear Waste Barrel with Muon Tomography using Micromegas Detectors",
+      "url": "https://arxiv.org/abs/2606.02557",
+      "year": 2026,
+      "evidence_level": "abstract",
+      "note": "Preprint abstract reports simulation/experiment and ROC material discrimination; not independently reproduced."
+    },
+    {
+      "id": "L043",
+      "title": "Time-uniform, nonparametric, nonasymptotic confidence sequences",
+      "url": "https://doi.org/10.1214/20-AOS1991",
+      "year": 2021,
+      "evidence_level": "abstract",
+      "note": "Abstract and introductory definition assessed; time-uniform guarantees and sequential testing are established statistical methods."
+    },
+    {
+      "id": "L044",
+      "title": "Generic E-variables for exact sequential k-sample tests that allow for optional stopping",
+      "url": "https://doi.org/10.1016/j.jspi.2023.106116",
+      "year": 2024,
+      "evidence_level": "abstract",
+      "note": "Publisher abstract: multi-stream tests with optional stopping and effect size; application of generic method alone not innovation."
+    },
+    {
+      "id": "L045",
+      "title": "Material discrimination using scattering and stopping of cosmic ray muons and electrons: Differentiating heavier from lighter metals as well as low-atomic weight materials",
+      "url": "https://doi.org/10.1016/j.nima.2014.11.027",
+      "year": 2015,
+      "evidence_level": "abstract",
+      "note": "Prior simulation and measurements combine scattering/stopping; simple modality fusion is established."
     }
   ],
   "searches": [
@@ -432,6 +480,12 @@
       "query": "Micromegas mux single-channel non-unique decoding, regularized multi-hit unfolding, reference track and cluster combination in scattering tomography",
       "source": "arXiv, author manuscript, publisher-indexed and publisher text",
       "note": "Closest prior art establishes generic demultiplexing and track-based fit precedents. File-specific mapping unresolved. Not exhaustive originality search."
+    },
+    {
+      "date": "2026-12-20",
+      "query": "Muon imaging task-level detection acquisition time ROC, sequential inference and controls, combined scattering transmission and time-lapse normalization",
+      "source": "Publisher abstracts, arXiv, selected full-text sections",
+      "note": "Open-question re-screen; no exhaustive novelty finding or approved new experiment."
     }
   ]
 }
