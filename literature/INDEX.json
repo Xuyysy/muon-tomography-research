@@ -256,8 +256,9 @@
       "title": "Development and field validation of the high-resolution muon radiography and muon tomography instruments based on large-area micromegas detectors",
       "url": "https://www.sciencedirect.com/science/article/pii/S0168900226009678",
       "evidence_level": "metadata",
-      "note": "Indexed abstract reports large-area detector and field validation; full page inaccessible.",
-      "year": 2026
+      "note": "Indexed abstract reports large-area detector and field validation; full page inaccessible. Publisher-indexed passages available: DOI 10.1016/j.nima.2026.172241, online 2026-11-19, four-layer mobile transmission instrument uses 12:1 multiplexing. Does not establish D001 scatter setup; full page inaccessible.",
+      "year": 2026,
+      "doi": "10.1016/j.nima.2026.172241"
     },
     {
       "id": "L032",
@@ -295,8 +296,32 @@
       "title": "A High-Compression-Ratio Channel-Multiplexing Method for Micropattern Gaseous Detectors",
       "url": "https://doi.org/10.1109/TNS.2025.3537159",
       "year": 2025,
-      "evidence_level": "metadata",
-      "note": "Indexed prior art on strip encoding and high compression; full paper not audited."
+      "evidence_level": "full_text",
+      "note": "Indexed prior art on strip encoding and high compression; full paper not audited. 2026-12-20: author manuscript text reviewed, reuse-distance constraints and single-electronics-channel non-uniqueness in four-layer test, limitations and published DOI; final version not fully verified."
+    },
+    {
+      "id": "L037",
+      "title": "A High Spatial Resolution Muon Tomography Prototype System based on Micromegas Detector",
+      "url": "https://arxiv.org/abs/2107.09841",
+      "year": 2021,
+      "evidence_level": "full_text",
+      "note": "Selected preprint sections II.B and III reviewed: unique adjacent strip-pair encoding, 150 mm prototype sensitive area; different apparatus, no D001-specific mapping."
+    },
+    {
+      "id": "L038",
+      "title": "Double hit reconstruction in large area multiplexed detectors",
+      "url": "https://doi.org/10.1063/1.5109315",
+      "year": 2019,
+      "evidence_level": "full_text",
+      "note": "Published abstract and preprint arXiv:1905.02460 sections III reviewed: regularized unfolding with known multiplexing matrix and measured channel charges; not directly applicable to cluster-only exports."
+    },
+    {
+      "id": "L039",
+      "title": "A mobile high spatial-resolution muography instrument based on large-area Micromegas detectors",
+      "url": "https://pubs.aip.org/aip/jap/article/138/17/174902/3371187/A-mobile-high-spatial-resolution-muography",
+      "year": 2025,
+      "evidence_level": "full_text",
+      "note": "Selected publisher text III.B/C: single-channel non-uniqueness and other-three-layer reference fit for resolution. Mobile transmission configuration, not file-specific validation."
     }
   ],
   "searches": [
@@ -401,6 +426,12 @@
       "query": "D001 dataset description eight-layer Micromegas FIGURES encoded multiplexing hit cluster ROOT data contract",
       "source": "Science Data Bank indexed publisher description; ChinaRxiv; USTC conference material; accepted manuscript text",
       "note": "Direct dataset page unavailable, screenshot calls failed. Documentary evidence not proof of exact file configuration."
+    },
+    {
+      "date": "2026-12-20",
+      "query": "Micromegas mux single-channel non-unique decoding, regularized multi-hit unfolding, reference track and cluster combination in scattering tomography",
+      "source": "arXiv, author manuscript, publisher-indexed and publisher text",
+      "note": "Closest prior art establishes generic demultiplexing and track-based fit precedents. File-specific mapping unresolved. Not exhaustive originality search."
     }
   ]
 }
