@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 15,
-  "as_of": "2026-12-13",
+  "revision": 16,
+  "as_of": "2026-12-20",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
   "formal_topic": null,
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "documentary_contract_partial_candidate_multiplicity_diagnostic_pending",
-    "scope": "Publisher metadata and related detector configurations cross-checked; existing bounded summary reexamined privately. Exact D001 physical mapping and candidate semantics unresolved. No accepted scientific claim or formal topic.",
+    "status": "candidate_diagnostic_reviewed_physical_contract_pending",
+    "scope": "Bounded same-sample diagnostic reviewed; structured candidate ambiguity and heterogeneous projection patterns observed descriptively. Persistent private storage recovery reported and metadata verified. Exact physical mapping and association unresolved; no accepted physical claim or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -58,14 +58,15 @@
       "paper_notes/S0_REFERENCE_GEOMETRY_STATUS_20261206.md",
       "paper_notes/S0_CRITICAL_REVIEW_STATUS_20261212.md",
       "paper_notes/S0_REAL_DATA_INTAKE_STATUS_20261213.md",
-      "paper_notes/S0_D001_DOCUMENTARY_STATUS_20261213.md"
+      "paper_notes/S0_D001_DOCUMENTARY_STATUS_20261213.md",
+      "paper_notes/S0_D001_CANDIDATE_DIAGNOSTIC_STATUS_20261220.md"
     ]
   },
   "blockers": [
     "No final selected scientific question or demonstrated novelty.",
-    "D001 license stated in publisher index; exact slot mapping, units, candidate association/encoding, alignment, independent acquisition and durable raw access unresolved.",
+    "D001 license stated in publisher index; exact slot mapping, units, candidate association/encoding, alignment and independent acquisition unresolved. Private persistent storage observed; worker-reported byte verification, reviewer raw rehash not performed.",
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Seek D001 file-specific documentation; propose a bounded descriptive candidate-multiplicity diagnostic using the same previously sampled entries, only after new read authorization. Distinguish encoded aliases from other multiplicity mechanisms without inferring causality or physical units. If supported, proceed to projection-specific held-out prediction with strong baselines. No simulation, training or formal topic freeze."
+  "next_action": "Seek D001 file-specific documentation and closely compare prior art on multiplexed-hit ambiguity. Evaluate a separately approved projection-specific held-out prediction feasibility test with simple baselines; no additional raw reads, simulations, training or formal topic freeze without required approval."
 }
