@@ -8,7 +8,7 @@
       "evidence_level": "abstract",
       "year": 2007,
       "doi": "10.1109/TIP.2007.901239",
-      "note": "Classical statistical MLEM reconstruction; reported method, not reproduced."
+      "note": "Classical statistical MLEM reconstruction; reported method, not reproduced. 2026-12-22 original PDF section II inspected: joint angle/displacement covariance is established."
     },
     {
       "id": "L002",
@@ -225,7 +225,7 @@
       "url": "https://arxiv.org/abs/1605.07605v2",
       "year": 2016,
       "evidence_level": "abstract",
-      "note": "v2 abstract inspected; indexed PDF passage on large-angle rejection bias, full PDF not audited."
+      "note": "v2 abstract inspected; indexed PDF passage on large-angle rejection bias, full PDF not audited. 2026-12-22 selected arXiv PDF section 4.3 inspected: excessive large-angle rejection can bias reconstructed scattering density."
     },
     {
       "id": "L028",
@@ -370,6 +370,22 @@
       "year": 2015,
       "evidence_level": "abstract",
       "note": "Prior simulation and measurements combine scattering/stopping; simple modality fusion is established."
+    },
+    {
+      "id": "L046",
+      "title": "GEANT4 Simulation of a Scintillating-Fibre Tracker for the Cosmic-ray Muon Tomography of Legacy Nuclear Waste Containers",
+      "url": "https://arxiv.org/abs/1309.3400",
+      "year": 2013,
+      "evidence_level": "full_text",
+      "note": "Selected preprint Fig. 3 and sections 3.1/4.7 inspected: large-angle loss due to finite detector acceptance, non-Gaussian tails and momentum dependence. Direct prior art."
+    },
+    {
+      "id": "L047",
+      "title": "Multiple Coulomb Scattering of muons in Lithium Hydride",
+      "url": "https://arxiv.org/abs/2209.10251",
+      "year": 2022,
+      "evidence_level": "full_text",
+      "note": "MICE accelerator study; CERN PDF section III.E inspected: angular acceptance from simulation and distribution correction. Adjacent strong baseline, not cosmic-ray tomography."
     }
   ],
   "searches": [
@@ -486,6 +502,12 @@
       "query": "Muon imaging task-level detection acquisition time ROC, sequential inference and controls, combined scattering transmission and time-lapse normalization",
       "source": "Publisher abstracts, arXiv, selected full-text sections",
       "note": "Open-question re-screen; no exhaustive novelty finding or approved new experiment."
+    },
+    {
+      "date": "2026-12-22",
+      "query": "muon scattering tomography finite acceptance large angle loss geometrical acceptance correction angular distribution angle displacement missing tracks; adjacent MICE acceptance correction",
+      "source": "Public publisher and arXiv/CERN full-text excerpts",
+      "note": "Targeted adversarial screen, not exhaustive coverage; selected sections inspected. Generic finite acceptance effects and joint scattering-displacement modelling are established."
     }
   ]
 }
