@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 26,
+  "revision": 27,
   "as_of": "2026-12-22",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "candidate_comparison_reference_scattering_conditional_no_topic_gate_pass",
-    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used. Targeted acceptance-related prior-art examination and private analytic countercheck weaken generic novelty; no formal direction choice or new scientific claim. Compared depth and material-inference candidates, reviewed known-reference momentum prior art, and performed private analytic measurement-noise countercheck. Generic reference normalization not novel; no candidate passed final selection gate.",
+    "status": "bounded_spectrum_robustness_proposal_awaiting_researcher_decision",
+    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used. Targeted acceptance-related prior-art examination and private analytic countercheck weaken generic novelty; no formal direction choice or new scientific claim. Compared depth and material-inference candidates, reviewed known-reference momentum prior art, and performed private analytic measurement-noise countercheck. Generic reference normalization not novel; no candidate passed final selection gate. A specific simulation-first feasibility protocol has been prepared privately with classical baselines, a finite-grid spectrum robustness metric, independent holdout and stopping criteria. This is a proposal, not approved execution, innovation or formal topic.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -63,7 +63,8 @@
       "paper_notes/S0_D001_AMBIGUITY_PRIOR_ART_20261220.md",
       "paper_notes/S0_QUESTION_RESCREEN_20261220.md",
       "paper_notes/S0_ACCEPTANCE_PRIOR_ART_STATUS_20261222.md",
-      "paper_notes/S0_REFERENCE_SCATTERING_PRIOR_ART_20261222.md"
+      "paper_notes/S0_REFERENCE_SCATTERING_PRIOR_ART_20261222.md",
+      "paper_notes/S0_SPECTRUM_ROBUSTNESS_STATUS_20261222.md"
     ]
   },
   "blockers": [
@@ -72,5 +73,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Assess a concrete simulation-first candidate with same-particle reference/target inference under realistic measurement noise and spectrum shift, only if a practical difference from known-material momentum normalization and classical joint likelihood is defensible. Compare with other physically meaningful tasks; verify hardware/validation assumptions or use documented reference geometry. No new simulations, training, original ROOT reads, formal direction or budget authorization."
+  "next_action": "Await researcher decision on the proposed bounded Geant4 feasibility pilot. If explicitly approved, prepare frozen source and zero-event preflight for independent release; no execution or budget increase inferred. If declined or no credible scientific contribution remains, compare a different task. Actual apparatus and validation constraints remain unknown."
 }
