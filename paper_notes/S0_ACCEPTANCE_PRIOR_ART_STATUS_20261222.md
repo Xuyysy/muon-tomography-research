@@ -1,0 +1,3 @@
+# Acceptance-related prior-art screening — 2026-12-22
+
+L001 joint scattering/displacement covariance, L027 large-angle selection bias, L046 geometric loss of large scattering angles and L047 simulated angular acceptance correction establish major adjacent precedents. Selected full-text sections inspected; this is not a systematic review or an assertion of exhaustive novelty. Generic effects or incorporating displacement alone should not be claimed as new. Continue comparing physically defined candidate questions, realistic instrument constraints and measurable incremental contribution against classical baselines. No formal topic decision, new simulation budget or new accepted claims. Detailed unpublished countercheck remains private.
