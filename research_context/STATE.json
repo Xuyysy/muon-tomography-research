@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": 18,
-  "as_of": "2026-12-20",
+  "revision": 19,
+  "as_of": "2026-12-22",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
   "formal_topic": null,
@@ -32,13 +32,13 @@
   },
   "engineering": {
     "compute": "Existing external compute capability may be reused only under reviewed task approval and data boundaries; see authorized private handoff for current compute state.",
-    "limits": "No new event or training budget. Historical Geant4 identity/energy/provenance issues remain unresolved; no production change.",
+    "limits": "One privately scoped researcher-approved feasibility pilot pending source review; no production change, training or additional experiment budget. Historical Geant4 identity/energy/provenance issues remain unresolved.",
     "foundation": "Ready for lightweight S0 research: record indexes, workflow, dependency-free checks and nine synthetic test cases. Initial foundation CI verified successful at eae5905346bd42b54b40d73bf69835303787c84c (run 47490132159); check current HEAD CI separately. No scientific validation, external-storage check, or new simulation. No separate template or additional infrastructure needed for S0."
   },
   "active_task": {
     "id": "S0",
-    "status": "question_first_rescreen_resources_pending",
-    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim.",
+    "status": "bounded_feasibility_pilot_preflight_pending",
+    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -70,5 +70,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Verify actual researcher/mentor instrument and control-data resources; privately compare the shortlisted physically defined research questions and closest strong baselines, perform bounded analytic feasibility checks as appropriate. D001 diagnostic paused; no additional data decoding, simulation, training or topic freeze without required approval."
+  "next_action": "Review the specifically authorized pilot source and zero-event preflight; release only the approved bounded experiment after provenance and data contract are checked. Independently review results before making any research decision. D001 paused; no other data decoding, simulation, training or topic freeze."
 }
