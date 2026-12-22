@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 22,
+  "revision": 23,
   "as_of": "2026-12-22",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -32,13 +32,13 @@
   },
   "engineering": {
     "compute": "Existing external compute capability may be reused only under reviewed task approval and data boundaries; see authorized private handoff for current compute state.",
-    "limits": "Researcher approved charged-capacity recovery of stopped pilot; original actual event maximum and scientific design unchanged. Zero-event corrected launch wrapper review pending; no production change, training or other simulation authorized.",
+    "limits": "Researcher-approved recovery wrapper independently verified with 17 substitute tests and fixed source review; bounded pilot released for manual activation. Original actual event maximum and scientific design unchanged; no production change, training or other simulation authorized.",
     "foundation": "Ready for lightweight S0 research: record indexes, workflow, dependency-free checks and nine synthetic test cases. Initial foundation CI verified successful at eae5905346bd42b54b40d73bf69835303787c84c (run 47490132159); check current HEAD CI separately. No scientific validation, external-storage check, or new simulation. No separate template or additional infrastructure needed for S0."
   },
   "active_task": {
     "id": "S0",
-    "status": "bounded_feasibility_pilot_recovery_preflight_pending",
-    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence.",
+    "status": "bounded_feasibility_pilot_recovery_released_awaiting_manual_activation",
+    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -70,5 +70,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Review corrected zero-event full launch wrapper and fixed source/config before issuing a new release for the unchanged bounded pilot. Independently verify delivery before drawing conclusions. No other simulated or real data reads or training."
+  "next_action": "Execute only the separately reviewed bounded pilot following manual researcher activation; independently review completed/stopped delivery before drawing conclusions. No other simulations, data reads or training."
 }
