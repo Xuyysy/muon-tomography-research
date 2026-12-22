@@ -1,0 +1,88 @@
+name: Original Paper Search connectors
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/skill-paper-search-connectors.yml'
+permissions:
+  contents: read
+jobs:
+  public-metadata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch pinned upstream source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: openags/paper-search-mcp
+          ref: cab1b5cc276a0cd004a0044003926a6440088049
+          persist-credentials: false
+          path: upstream
+      - name: Verify modules, install locked minimal dependencies and search
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          test "$(git rev-parse HEAD)" = cab1b5cc276a0cd004a0044003926a6440088049
+          test "$(git hash-object uv.lock)" = e11ccdd4a9de1c2ee6047ce8f26f0ebb38809922
+          test "$(git hash-object paper_search_mcp/__init__.py)" = 19b0816fdfe3b5f1280a1f431291ffc77dd1be4e
+          test "$(git hash-object paper_search_mcp/config.py)" = e5b4a53ebcbbf6b6c67e98220a6e44286bfceeaf
+          test "$(git hash-object paper_search_mcp/paper.py)" = 1e26332b2bb766e097fcff807a71c6492c8aaad8
+          test "$(git hash-object paper_search_mcp/utils.py)" = 0a6027cb85b12063f1cd1ef46102f5c00066721d
+          test "$(git hash-object paper_search_mcp/academic_platforms/__init__.py)" = e69de29bb2d1d6434b8b29ae775ad8c2e48c5391
+          test "$(git hash-object paper_search_mcp/academic_platforms/base.py)" = 4958483f10a89a221cc901ef7d1b3cc46db05f66
+          test "$(git hash-object paper_search_mcp/academic_platforms/crossref.py)" = 8f1c0bb461c7035e8e1884aa471106eb5442027f
+          test "$(git hash-object paper_search_mcp/academic_platforms/openalex.py)" = a2277c7b6bf719e28e73f61050a1b0c1cd551f1f
+          temp="$(mktemp -d)"
+          python3 -m venv "$temp/venv"
+          cat > "$temp/requirements.txt" <<'REQ'
+          requests @ https://files.pythonhosted.org/packages/1e/db/4254e3eabe8020b458f1a747140d32277ec7a271daf1d235b70dc0b4e6e3/requests-2.32.5-py3-none-any.whl --hash=sha256:2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6
+          urllib3 @ https://files.pythonhosted.org/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl --hash=sha256:bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4
+          certifi @ https://files.pythonhosted.org/packages/9a/3c/c17fb3ca2d9c3acff52e30b309f538586f9f5b9c9cf454f3845fc9af4881/certifi-2026.2.25-py3-none-any.whl --hash=sha256:027692e4402ad994f1c42e52a4997a9763c646b73e4096e4d5d6db8af1d6f0fa
+          idna @ https://files.pythonhosted.org/packages/0e/61/66938bbb5fc52dbdf84594873d5b51fb1f7c7794e9c0f5bd885f30bc507b/idna-3.11-py3-none-any.whl --hash=sha256:771a87f49d9defaf64091e6e6fe9c18d4833f140bd19464795bc32d966ca37ea
+          charset-normalizer @ https://files.pythonhosted.org/packages/2a/68/687187c7e26cb24ccbd88e5069f5ef00eba804d36dde11d99aad0838ab45/charset_normalizer-3.4.6-py3-none-any.whl --hash=sha256:947cf925bc916d90adba35a64c82aace04fa39b46b52d4630ece166655905a69
+          REQ
+          "$temp/venv/bin/python" -m pip --isolated install --no-deps --require-hashes --only-binary=:all: --disable-pip-version-check -r "$temp/requirements.txt"
+          "$temp/venv/bin/python" -m pip check
+          "$temp/venv/bin/python" --version
+          # Start in an empty HOME and sterile environment. Only two public metadata connectors.
+          mkdir "$temp/home"
+          env -i PATH="$PATH" HOME="$temp/home" PAPER_SEARCH_MCP_ENV_FILE="$temp/no-env" "$temp/venv/bin/python" - <<'PY'
+          import json, logging, hashlib
+          from paper_search_mcp.academic_platforms.crossref import CrossRefSearcher
+          from paper_search_mcp.academic_platforms.openalex import OpenAlexSearcher
+          query = "muon scattering tomography reconstruction"
+          output = {}
+          class Capture(logging.Handler):
+              def __init__(self):
+                  super().__init__(logging.WARNING)
+                  self.messages = []
+              def emit(self, record):
+                  self.messages.append({"severity":record.levelname, "message":record.getMessage()[:300]})
+          for name, searcher in [("crossref", CrossRefSearcher()), ("openalex", OpenAlexSearcher(api_key="",email=""))]:
+              cap = Capture()
+              log = logging.getLogger(searcher.__class__.__module__)
+              log.addHandler(cap)
+              log.propagate = False
+              statuses = []
+              def status(resp, *args, **kwargs):
+                  statuses.append(resp.status_code)
+              searcher.session.hooks["response"].append(status)
+              searcher.session.trust_env = False
+              try:
+                  papers = searcher.search(query, max_results=15)
+                  records = [{k:getattr(p,k) for k in ("title","doi","paper_id","source")} for p in papers]
+                  if len(records)>15: raise RuntimeError("unexpected record count")
+                  valid = bool(records) and statuses[-1:] == [200] and not any(x["severity"]=="ERROR" for x in cap.messages)
+                  output[name] = {"status":"ok" if valid else "failed_or_empty","http":statuses,"records":records,"warnings":cap.messages}
+              except Exception as exc:
+                  output[name] = {"status":"failed","http":statuses,"error_type":type(exc).__name__}
+              finally:
+                  searcher.session.close()
+                  log.removeHandler(cap)
+          payload = json.dumps({"query":query,"source_results":output},ensure_ascii=True,sort_keys=True)
+          print(payload)
+          print("summary_sha256=" + hashlib.sha256(payload.encode()).hexdigest())
+          assert any(v["status"]=="ok" for v in output.values()), "No source yielded verified successful search"
+          PY
