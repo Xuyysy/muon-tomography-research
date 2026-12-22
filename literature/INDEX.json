@@ -146,7 +146,7 @@
       "url": "https://www.mdpi.com/2571-712X/8/2/43",
       "year": 2025,
       "evidence_level": "metadata",
-      "note": "Indexed text on hit-based momentum inference and instrument constraints."
+      "note": "Indexed text on hit-based momentum inference and instrument constraints. 2026-12-22 sections 2.4 and 3 reviewed: 3 known 4 cm Pb reference scattering layers, 8 detector planes, angle-derived momentum estimator and ML comparison; discusses energy loss and detection constraints."
     },
     {
       "id": "L018",
@@ -386,6 +386,30 @@
       "year": 2022,
       "evidence_level": "full_text",
       "note": "MICE accelerator study; CERN PDF section III.E inspected: angular acceptance from simulation and distribution correction. Adjacent strong baseline, not cosmic-ray tomography."
+    },
+    {
+      "id": "L048",
+      "title": "A modified multi-group model of angular and momentum distribution of cosmic-ray muons for thickness measurement and material discrimination of slabs",
+      "url": "https://doi.org/10.1007/s41365-018-0363-7",
+      "year": 2018,
+      "evidence_level": "metadata",
+      "note": "Publisher-indexed abstract/text describes grouped zenith/momentum distribution and calibration using lead; full page inaccessible."
+    },
+    {
+      "id": "L049",
+      "title": "An iterative algorithm for enhanced image reconstruction and material identification in muon tomography",
+      "url": "https://doi.org/10.1016/j.radphyschem.2025.113584",
+      "year": 2026,
+      "evidence_level": "abstract",
+      "note": "Publisher abstract and snippets: PoCA, momentum, Highland formula for thickness and radiation length; Geant4 simulation."
+    },
+    {
+      "id": "L050",
+      "title": "Exploration of large angle scattering events for muon tomography",
+      "url": "https://doi.org/10.1088/1402-4896/ae2abe",
+      "year": 2025,
+      "evidence_level": "abstract",
+      "note": "Indexed abstract reports experimental tungsten blocks and Breit-Wigner model robust to angular limits; direct publisher access failed."
     }
   ],
   "searches": [
@@ -508,6 +532,12 @@
       "query": "muon scattering tomography finite acceptance large angle loss geometrical acceptance correction angular distribution angle displacement missing tracks; adjacent MICE acceptance correction",
       "source": "Public publisher and arXiv/CERN full-text excerpts",
       "note": "Targeted adversarial screen, not exhaustive coverage; selected sections inspected. Generic finite acceptance effects and joint scattering-displacement modelling are established."
+    },
+    {
+      "date": "2026-12-22",
+      "query": "muon tomography material discrimination unknown momentum reference material scattering ratio same muon and thickness ambiguity; non-Gaussian scattering reference",
+      "source": "Publisher full-text selected sections and indexed abstracts",
+      "note": "Targeted comparison, not exhaustive. Known passive-layer momentum inference is established; ordinary ratio normalization not a new method."
     }
   ]
 }
