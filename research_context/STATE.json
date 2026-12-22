@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 25,
+  "revision": 26,
   "as_of": "2026-12-22",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "candidate_prior_art_countercheck_complete_comparison_pending",
-    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used. Targeted acceptance-related prior-art examination and private analytic countercheck weaken generic novelty; no formal direction choice or new scientific claim.",
+    "status": "candidate_comparison_reference_scattering_conditional_no_topic_gate_pass",
+    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used. Targeted acceptance-related prior-art examination and private analytic countercheck weaken generic novelty; no formal direction choice or new scientific claim. Compared depth and material-inference candidates, reviewed known-reference momentum prior art, and performed private analytic measurement-noise countercheck. Generic reference normalization not novel; no candidate passed final selection gate.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -62,7 +62,8 @@
       "paper_notes/S0_D001_CANDIDATE_DIAGNOSTIC_STATUS_20261220.md",
       "paper_notes/S0_D001_AMBIGUITY_PRIOR_ART_20261220.md",
       "paper_notes/S0_QUESTION_RESCREEN_20261220.md",
-      "paper_notes/S0_ACCEPTANCE_PRIOR_ART_STATUS_20261222.md"
+      "paper_notes/S0_ACCEPTANCE_PRIOR_ART_STATUS_20261222.md",
+      "paper_notes/S0_REFERENCE_SCATTERING_PRIOR_ART_20261222.md"
     ]
   },
   "blockers": [
@@ -71,5 +72,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Compare narrowed task candidates against classical baselines, existing closest literature and actual accessible instrument/trigger/validation conditions. Generic acceptance correction or angle-displacement covariance alone is not novelty. No new simulation, training or formal topic freeze without approval."
+  "next_action": "Assess a concrete simulation-first candidate with same-particle reference/target inference under realistic measurement noise and spectrum shift, only if a practical difference from known-material momentum normalization and classical joint likelihood is defensible. Compare with other physically meaningful tasks; verify hardware/validation assumptions or use documented reference geometry. No new simulations, training, original ROOT reads, formal direction or budget authorization."
 }
