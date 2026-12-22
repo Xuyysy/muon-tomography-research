@@ -1,0 +1,53 @@
+name: Original paper-lookup skill
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/skill-paper-lookup.yml'
+permissions:
+  contents: read
+jobs:
+  arxiv-muon-baselines:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch pinned original skill
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: K-Dense-AI/scientific-agent-skills
+          ref: 4c84072e38c381581b8217a314211d24cc20a4d3
+          persist-credentials: false
+          sparse-checkout: skills/paper-lookup/scripts
+          path: upstream
+      - name: Verify original source and run bounded literature lookup
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          test "$(git rev-parse HEAD)" = 4c84072e38c381581b8217a314211d24cc20a4d3
+          skill=skills/paper-lookup/scripts
+          test "$(git hash-object "$skill/arxiv_atom.py")" = 29b21295c9f4599a3dd2b7c2ef73db5d7c9c44ed
+          test "$(git hash-object "$skill/_common.py")" = 1b7269b9ecc6c71d34af83ce146bcbd735a81a19
+          python3 --version
+          python3 -c 'import sys; assert sys.version_info >= (3,11)'
+          out="$(mktemp -d)"
+          # Only public literature; no user data, secrets, extra dependencies or simulation.
+          curl --fail --silent --show-error --proto '=https' --connect-timeout 15 --max-time 90 --max-filesize 1048576 --get \
+            --data-urlencode 'search_query=(ti:muon OR ti:muography) AND (ti:tomography OR ti:imaging) AND (abs:scattering OR abs:reconstruction)' \
+            --data-urlencode 'start=0' --data-urlencode 'max_results=15' \
+            --data-urlencode 'sortBy=relevance' \
+            'https://export.arxiv.org/api/query' -o "$out/feed.xml"
+          python3 "$skill/arxiv_atom.py" "$out/feed.xml" -o "$out/papers.json"
+          sha256sum "$out/feed.xml" "$out/papers.json"
+          python3 - "$out/papers.json" <<'PY'
+          import json, sys
+          with open(sys.argv[1], encoding="utf-8") as f:
+              data = json.load(f)
+          assert data["returned"] == len(data["entries"]) <= 15
+          assert isinstance(data["total_results"], int)
+          assert data["total_results"] >= data["returned"]
+          result = {k:data[k] for k in ("total_results","returned","query_as_executed")}
+          result["entries"] = [{k:p[k] for k in ("arxiv_id_versioned","title","doi","published")} for p in data["entries"]]
+          print(json.dumps(result, ensure_ascii=True))
+          PY
