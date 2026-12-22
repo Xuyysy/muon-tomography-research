@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": 24,
+  "revision": 25,
   "as_of": "2026-12-22",
   "repository": "Xuyysy/muon-tomography-research",
   "phase": "open_research_question_exploration",
@@ -37,8 +37,8 @@
   },
   "active_task": {
     "id": "S0",
-    "status": "bounded_feasibility_pilot_reviewed_candidate_comparison",
-    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used.",
+    "status": "candidate_prior_art_countercheck_complete_comparison_pending",
+    "scope": "Researcher approved refocus from D001-specific engineering to open scientific-question selection. D001 retained as optional validation resource; no active data analysis. Initial scattering/transmission and task-level prior-art re-screen recorded; no formal topic or new accepted claim. Researcher approved one bounded feasibility check, with zero-event source review before execution. No new accepted evidence. Zero-event preflight reviewed, source release recorded privately; no new accepted scientific evidence. Stage B failed at an operator launch-wrapper dependency before any transport; no scientific results. Researcher approved bounded recovery preserving original experiment scope; no new evidence. Corrected wrapper independently reviewed and released for manual activation; zero new simulation events and no scientific evidence. The bounded simulation pilot completed and its raw-event accounting and frozen statistical analysis were independently replayed; review accepts only its restricted feasibility evidence, not a general method, instrument calibration, novelty claim or formal topic. All authorized compute used. Targeted acceptance-related prior-art examination and private analytic countercheck weaken generic novelty; no formal direction choice or new scientific claim.",
     "read": [
       "AGENTS.md",
       "research_questions/SELECTION_PROTOCOL.md",
@@ -61,7 +61,8 @@
       "paper_notes/S0_D001_DOCUMENTARY_STATUS_20261213.md",
       "paper_notes/S0_D001_CANDIDATE_DIAGNOSTIC_STATUS_20261220.md",
       "paper_notes/S0_D001_AMBIGUITY_PRIOR_ART_20261220.md",
-      "paper_notes/S0_QUESTION_RESCREEN_20261220.md"
+      "paper_notes/S0_QUESTION_RESCREEN_20261220.md",
+      "paper_notes/S0_ACCEPTANCE_PRIOR_ART_STATUS_20261222.md"
     ]
   },
   "blockers": [
@@ -70,5 +71,5 @@
     "Version-specific closest prior-art review incomplete.",
     "Any reused simulation pipeline must be reviewed before production evidence."
   ],
-  "next_action": "Return to scientific question selection: evaluate whether restricted simulation effect motivates a falsifiable and identifiable task against nearest prior art and simple alternatives; assess actual instrument constraints and validation resources. No new simulation or formal topic freeze before review and approval."
+  "next_action": "Compare narrowed task candidates against classical baselines, existing closest literature and actual accessible instrument/trigger/validation conditions. Generic acceptance correction or angle-displacement covariance alone is not novelty. No new simulation, training or formal topic freeze without approval."
 }
