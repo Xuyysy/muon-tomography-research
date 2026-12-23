@@ -1,0 +1,61 @@
+name: MINT original bounded CPU preflight
+on:
+  push:
+    branches: [research/mint-reproduction-pilot-001]
+    paths: ['.github/workflows/mint-original-preflight.yml']
+permissions:
+  contents: read
+jobs:
+  original-cpu:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+      PYTHONUNBUFFERED: '1'
+      CUDA_VISIBLE_DEVICES: ''
+    steps:
+      - name: Fetch exact public upstream MINT source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: dr4kan/MINT
+          ref: 3ea2682eadec68a3e6e9a844394c735a90ab5dbd
+          persist-credentials: false
+          path: upstream
+      - name: Validate source and provision CPU environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          test "$(git rev-parse HEAD)" = 3ea2682eadec68a3e6e9a844394c735a90ab5dbd
+          test "$(git hash-object pyproject.toml)" = 273674f2fcd7b08c282f4a4d8c7b886cc04dc455
+          test "$(git hash-object examples/train_minimal.py)" = 6c7d194c6edc4bdcd16bcb4e8275508c6486284c
+          test "$(git hash-object tests/test_smoke.py)" = fe4c3fe29f9dfad051609e18680a25296b69b693
+          test "$(git hash-object src/mint/data.py)" = a5cbbbfcddc7f138d1cfbb5c4f2ece6b67967643
+          test "$(git hash-object src/mint/forward.py)" = 6cda011c528d4bae35a5b88d2b2b8d7c41c36284
+          test "$(git hash-object src/mint/losses.py)" = d3bb1e29de8b43ad94495c9bd7c0bc9fe152f030
+          test "$(git hash-object src/mint/physics.py)" = 6419e2567aa92a0a98af96913fc59b801b3cd0f9
+          test "$(git hash-object src/mint/train.py)" = a5a9d7ac77910c19cfef95bc3ffa4ef4cb37e712
+          test "$(git hash-object src/mint/encoding.py)" = 7adcc2ba8d215913f3006de6dfdf28dd1f09626c
+          test "$(git hash-object src/mint/field.py)" = 5c768660fe3b40a965a7f707a4b171190e75118a
+          test "$(git hash-object src/mint/__init__.py)" = df5ebee76d37ef2d18ee58893e8080e8252a2648
+          test "$(git hash-object LICENSE)" = 8663cfdd176d0531c7267192f058cf5d3337ec66
+          python3.12 --version
+          python3.12 -m venv "$RUNNER_TEMP/mint-venv"
+          "$RUNNER_TEMP/mint-venv/bin/python" -m pip install --disable-pip-version-check --retries 0 --timeout 30 --only-binary=:all: --index-url https://download.pytorch.org/whl/cpu 'torch==2.8.0+cpu'
+          "$RUNNER_TEMP/mint-venv/bin/python" -m pip check
+          "$RUNNER_TEMP/mint-venv/bin/python" -m pip freeze
+          "$RUNNER_TEMP/mint-venv/bin/python" -c 'import torch; print(torch.__version__, torch.version.cuda); assert torch.__version__ == "2.8.0+cpu" and torch.version.cuda is None'
+      - name: Run original tests and unmodified example once
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd upstream
+          export PYTHONPATH="$PWD/src"
+          PY="$RUNNER_TEMP/mint-venv/bin/python"
+          echo "Original test start $(date -u +%FT%TZ)"
+          "$PY" -m unittest discover -s tests -p test_smoke.py -v
+          echo "Original demo start $(date -u +%FT%TZ)"
+          "$PY" examples/train_minimal.py
+          echo "Original demo completed $(date -u +%FT%TZ)"
+          test -z "$(git status --porcelain --untracked-files=no)"
